@@ -1,0 +1,5986 @@
+{
+  "metadata": {
+    "name": "German A1-A2 Learning Platform Seed",
+    "version": "2026.04",
+    "defaultUserId": "local-learner",
+    "description": "Structured seed content generated from the provided A1 and A2 transcript/course-note PDFs. Extend this file to add B1, B2, or deeper lesson modules.",
+    "sourceRoot": "/Users/kyodemer/Desktop/German notes",
+    "sourceFiles": [
+      "A1/A1 German Transcript for youtube video.pdf",
+      "A1/Complete-A1-Course-Notes.pdf",
+      "A1/A1-Vocab-and-Phrases-Only-Notes.pdf",
+      "A2/A2 German Transcript for youtube video.pdf",
+      "A2/Complete-A2-Course-Notes.pdf",
+      "A2/A2-Vocab-and-Phrases-Only-Notes.pdf"
+    ]
+  },
+  "levels": [
+    {
+      "id": "a1",
+      "label": "A1",
+      "title": "A1 Foundation",
+      "targetDays": 18,
+      "recommendedPace": "Study one lesson per day, with review days after major grammar clusters.",
+      "description": "Build survival German from alphabet and greetings through cases, Perfekt, directions, shopping, and doctor appointments.",
+      "sourceFiles": [
+        "A1/A1 German Transcript for youtube video.pdf",
+        "A1/Complete-A1-Course-Notes.pdf",
+        "A1/A1-Vocab-and-Phrases-Only-Notes.pdf"
+      ],
+      "chapters": [
+        {
+          "id": "a1-ch01",
+          "number": 1,
+          "title": "Basics, Alphabet, Greetings, Introductions",
+          "timestamp": "00:11:20-00:45:00",
+          "summary": "German alphabet, sounds, greetings, farewells, basic phrases, and self-introduction."
+        },
+        {
+          "id": "a1-ch02",
+          "number": 2,
+          "title": "Articles, Dictionary Skills, Days",
+          "timestamp": "00:45:00-01:31:00",
+          "summary": "Definite and indefinite articles, article lookup, asking about things, common classroom phrases, and weekdays."
+        },
+        {
+          "id": "a1-ch03",
+          "number": 3,
+          "title": "Pronouns, Plurals, Numbers, Dates",
+          "timestamp": "01:31:00-02:12:00",
+          "summary": "Personal pronouns, singular and plural nouns, numbers, phone numbers, months, and dates."
+        },
+        {
+          "id": "a1-ch04",
+          "number": 4,
+          "title": "Sentence Structure, Present Tense, Negation",
+          "timestamp": "02:12:00-03:03:00",
+          "summary": "Verb-second sentence structure, regular verbs in present tense, nicht and kein, time, ordering and paying."
+        },
+        {
+          "id": "a1-ch05",
+          "number": 5,
+          "title": "Questions, Time Prepositions, Weather",
+          "timestamp": "03:03:00-03:49:00",
+          "summary": "Yes-no questions, W-questions, time prepositions, getting-to-know-you questions, weather, and seasons."
+        },
+        {
+          "id": "a1-ch06",
+          "number": 6,
+          "title": "Adjectives, Endings, Colors",
+          "timestamp": "03:49:00-04:35:00",
+          "summary": "Basic adjectives, adjective endings, colors, and describing people and objects."
+        },
+        {
+          "id": "a1-ch07",
+          "number": 7,
+          "title": "Modal Verbs, Separable Verbs, Daily Routine",
+          "timestamp": "04:35:00-05:23:00",
+          "summary": "Present-tense modal verbs, separable verbs, and talking about daily routine."
+        },
+        {
+          "id": "a1-ch08",
+          "number": 8,
+          "title": "Past Tense, Transport, Plans",
+          "timestamp": "05:23:00-05:37:00",
+          "summary": "Past of haben and sein, regular and irregular past forms, transport vocabulary, appointments, and plans."
+        },
+        {
+          "id": "a1-ch09",
+          "number": 9,
+          "title": "Perfekt, Apartment, Weekend",
+          "timestamp": "05:37:00-05:59:00",
+          "summary": "Perfekt and participles, apartment vocabulary, and talking about the weekend."
+        },
+        {
+          "id": "a1-ch10",
+          "number": 10,
+          "title": "Accusative Case, Professions",
+          "timestamp": "05:59:00-06:26:00",
+          "summary": "Accusative articles, pronouns, adjective endings, negation, professions, and talking about work."
+        },
+        {
+          "id": "a1-ch11",
+          "number": 11,
+          "title": "Possessives, Clothing",
+          "timestamp": "06:26:00-06:43:00",
+          "summary": "Possessive articles and pronouns in nominative and accusative, clothing vocabulary, and shopping phrases."
+        },
+        {
+          "id": "a1-ch12",
+          "number": 12,
+          "title": "Dative Introduction, Directions",
+          "timestamp": "06:43:00-07:07:00",
+          "summary": "Intro to dative, location and direction prepositions, directions, and finding places."
+        },
+        {
+          "id": "a1-ch13",
+          "number": 13,
+          "title": "Comparison, Demonstratives, Grocery Shopping",
+          "timestamp": "07:07:00-07:32:00",
+          "summary": "Basic comparison, demonstrative pronouns, grocery vocabulary, prices, and frequency words."
+        },
+        {
+          "id": "a1-ch14",
+          "number": 14,
+          "title": "Imperative, Body, Doctor Appointment",
+          "timestamp": "07:32:00-08:05:00",
+          "summary": "Imperative forms, body parts, pain and illness, and booking a doctor's appointment."
+        }
+      ],
+      "days": [
+        {
+          "id": "a1-day-01",
+          "level": "a1",
+          "day": 1,
+          "chapterId": "a1-ch01",
+          "title": "Alphabet, Sounds, Greetings",
+          "focus": "Pronunciation and first contact",
+          "durationMinutes": 120,
+          "video": {
+            "source": "A1 transcript",
+            "timestampStart": "00:11:20",
+            "timestampEnd": "00:45:00",
+            "watchMinutes": 34
+          },
+          "sourceRefs": [
+            {
+              "file": "A1/A1 German Transcript for youtube video.pdf",
+              "pages": "5-18",
+              "timestamp": "00:11:20-00:45:00"
+            },
+            {
+              "file": "A1/A1-Vocab-and-Phrases-Only-Notes.pdf",
+              "pages": "3-22",
+              "note": "Greetings and farewells"
+            }
+          ],
+          "objectives": [
+            "Recognize the German alphabet and special characters.",
+            "Use formal and informal greetings.",
+            "Introduce yourself with one simple sentence."
+          ],
+          "grammar": [
+            {
+              "title": "German sounds and capitalization",
+              "explanation": "German nouns are always capitalized. Umlauts change vowel quality: a, o, u become ä, ö, ü. The letter ß sounds like a sharp s.",
+              "examples": [
+                {
+                  "de": "Ich heiße Mina.",
+                  "en": "My name is Mina."
+                },
+                {
+                  "de": "Das ist ein Haus.",
+                  "en": "That is a house."
+                }
+              ]
+            }
+          ],
+          "vocabulary": [
+            {
+              "de": "Hallo",
+              "en": "hello",
+              "type": "greeting"
+            },
+            {
+              "de": "Guten Morgen",
+              "en": "good morning",
+              "type": "greeting"
+            },
+            {
+              "de": "Guten Tag",
+              "en": "good day",
+              "type": "greeting"
+            },
+            {
+              "de": "Guten Abend",
+              "en": "good evening",
+              "type": "greeting"
+            },
+            {
+              "de": "Auf Wiedersehen",
+              "en": "goodbye",
+              "type": "farewell"
+            },
+            {
+              "de": "Danke",
+              "en": "thank you",
+              "type": "phrase"
+            },
+            {
+              "de": "Bitte",
+              "en": "please / you're welcome",
+              "type": "phrase"
+            },
+            {
+              "de": "Entschuldigung",
+              "en": "excuse me / sorry",
+              "type": "phrase"
+            }
+          ],
+          "phrases": [
+            {
+              "de": "Ich heiße Alex.",
+              "en": "My name is Alex.",
+              "context": "introduction"
+            },
+            {
+              "de": "Wie heißen Sie?",
+              "en": "What is your name?",
+              "context": "formal"
+            },
+            {
+              "de": "Freut mich.",
+              "en": "Nice to meet you.",
+              "context": "introduction"
+            }
+          ],
+          "exercises": [
+            {
+              "type": "speaking",
+              "prompt": "Say a formal greeting, your name, and a farewell five times aloud."
+            },
+            {
+              "type": "writing",
+              "prompt": "Write a four-line mini dialogue using Hallo, Wie heißen Sie, Ich heiße, and Auf Wiedersehen."
+            }
+          ],
+          "quiz": [
+            {
+              "id": "a1-day-01-q1",
+              "prompt": "Which phrase is the most formal farewell?",
+              "choices": [
+                "Tschüss",
+                "Auf Wiedersehen",
+                "Hallo",
+                "Freut mich"
+              ],
+              "answer": "Auf Wiedersehen",
+              "explanation": "Auf Wiedersehen is the standard formal goodbye."
+            },
+            {
+              "id": "a1-day-01-q2",
+              "prompt": "What does Ich heiße mean?",
+              "choices": [
+                "I live",
+                "My name is",
+                "I learn",
+                "I come from"
+              ],
+              "answer": "My name is",
+              "explanation": "Ich heiße literally means I am called."
+            }
+          ],
+          "checklist": [
+            {
+              "id": "watch",
+              "label": "Watch the source segment",
+              "minutes": 34
+            },
+            {
+              "id": "notes",
+              "label": "Review alphabet and greeting notes",
+              "minutes": 25
+            },
+            {
+              "id": "flashcards",
+              "label": "Practice vocabulary flashcards",
+              "minutes": 20
+            },
+            {
+              "id": "quiz",
+              "label": "Complete the lesson quiz",
+              "minutes": 10
+            }
+          ],
+          "reviewPrompt": "Introduce yourself without looking at notes."
+        },
+        {
+          "id": "a1-day-02",
+          "level": "a1",
+          "day": 2,
+          "chapterId": "a1-ch02",
+          "title": "Articles, Things, Weekdays",
+          "focus": "Noun gender and basic classroom phrases",
+          "durationMinutes": 120,
+          "video": {
+            "source": "A1 transcript",
+            "timestampStart": "00:45:00",
+            "timestampEnd": "01:31:00",
+            "watchMinutes": 46
+          },
+          "sourceRefs": [
+            {
+              "file": "A1/A1 German Transcript for youtube video.pdf",
+              "pages": "18-35",
+              "timestamp": "00:45:00-01:31:00"
+            },
+            {
+              "file": "A1/Complete-A1-Course-Notes.pdf",
+              "pages": "article section",
+              "note": "Definite and indefinite articles"
+            }
+          ],
+          "objectives": [
+            "Identify der, die, and das as definite articles.",
+            "Ask what something is.",
+            "Use common learner phrases when confused."
+          ],
+          "grammar": [
+            {
+              "title": "Definite and indefinite articles",
+              "explanation": "Every German noun has a grammatical gender. Learn nouns with the article: der for masculine, die for feminine, das for neuter. Indefinite articles are ein and eine.",
+              "examples": [
+                {
+                  "de": "Das ist der Tisch.",
+                  "en": "That is the table."
+                },
+                {
+                  "de": "Das ist eine Tasche.",
+                  "en": "That is a bag."
+                }
+              ]
+            }
+          ],
+          "vocabulary": [
+            {
+              "de": "der Tisch",
+              "en": "the table",
+              "type": "noun"
+            },
+            {
+              "de": "die Tasche",
+              "en": "the bag",
+              "type": "noun"
+            },
+            {
+              "de": "das Buch",
+              "en": "the book",
+              "type": "noun"
+            },
+            {
+              "de": "der Montag",
+              "en": "Monday",
+              "type": "weekday"
+            },
+            {
+              "de": "der Freitag",
+              "en": "Friday",
+              "type": "weekday"
+            },
+            {
+              "de": "verstehen",
+              "en": "to understand",
+              "type": "verb"
+            },
+            {
+              "de": "wiederholen",
+              "en": "to repeat",
+              "type": "verb"
+            },
+            {
+              "de": "langsam",
+              "en": "slowly",
+              "type": "adverb"
+            }
+          ],
+          "phrases": [
+            {
+              "de": "Was ist das?",
+              "en": "What is that?",
+              "context": "asking"
+            },
+            {
+              "de": "Ich verstehe nicht.",
+              "en": "I do not understand.",
+              "context": "classroom"
+            },
+            {
+              "de": "Können Sie das bitte wiederholen?",
+              "en": "Can you please repeat that?",
+              "context": "formal"
+            }
+          ],
+          "exercises": [
+            {
+              "type": "sorting",
+              "prompt": "Create three columns for der, die, and das. Add five nouns you know to the correct column."
+            },
+            {
+              "type": "speaking",
+              "prompt": "Point to five objects near you and ask: Was ist das?"
+            }
+          ],
+          "quiz": [
+            {
+              "id": "a1-day-02-q1",
+              "prompt": "Which article belongs with Buch in the seed notes?",
+              "choices": [
+                "der",
+                "die",
+                "das",
+                "den"
+              ],
+              "answer": "das",
+              "explanation": "Book is das Buch."
+            },
+            {
+              "id": "a1-day-02-q2",
+              "prompt": "What should you say when you do not understand?",
+              "choices": [
+                "Ich verstehe nicht.",
+                "Ich heiße nicht.",
+                "Ich komme nicht.",
+                "Ich trinke nicht."
+              ],
+              "answer": "Ich verstehe nicht.",
+              "explanation": "Ich verstehe nicht means I do not understand."
+            }
+          ],
+          "checklist": [
+            {
+              "id": "watch",
+              "label": "Watch articles and phrases segment",
+              "minutes": 46
+            },
+            {
+              "id": "notes",
+              "label": "Review article notes",
+              "minutes": 25
+            },
+            {
+              "id": "flashcards",
+              "label": "Drill noun article cards",
+              "minutes": 20
+            },
+            {
+              "id": "quiz",
+              "label": "Complete article quiz",
+              "minutes": 10
+            }
+          ],
+          "reviewPrompt": "Name five objects with their articles."
+        },
+        {
+          "id": "a1-day-03",
+          "level": "a1",
+          "day": 3,
+          "chapterId": "a1-ch03",
+          "title": "Pronouns, Numbers, Dates",
+          "focus": "People, counting, and contact details",
+          "durationMinutes": 120,
+          "video": {
+            "source": "A1 transcript",
+            "timestampStart": "01:31:00",
+            "timestampEnd": "02:12:00",
+            "watchMinutes": 41
+          },
+          "sourceRefs": [
+            {
+              "file": "A1/A1 German Transcript for youtube video.pdf",
+              "pages": "35-52",
+              "timestamp": "01:31:00-02:12:00"
+            }
+          ],
+          "objectives": [
+            "Use personal pronouns in singular and plural.",
+            "Count and say simple phone numbers.",
+            "Say the month and date."
+          ],
+          "grammar": [
+            {
+              "title": "Personal pronouns",
+              "explanation": "Pronouns replace nouns. German distinguishes informal du and formal Sie. The capital S in Sie signals formal you in writing.",
+              "examples": [
+                {
+                  "de": "Ich lerne Deutsch.",
+                  "en": "I am learning German."
+                },
+                {
+                  "de": "Sie wohnen in Berlin.",
+                  "en": "You live in Berlin. / They live in Berlin."
+                }
+              ]
+            }
+          ],
+          "vocabulary": [
+            {
+              "de": "ich",
+              "en": "I",
+              "type": "pronoun"
+            },
+            {
+              "de": "du",
+              "en": "you informal",
+              "type": "pronoun"
+            },
+            {
+              "de": "er / sie / es",
+              "en": "he / she / it",
+              "type": "pronoun"
+            },
+            {
+              "de": "wir",
+              "en": "we",
+              "type": "pronoun"
+            },
+            {
+              "de": "Sie",
+              "en": "you formal",
+              "type": "pronoun"
+            },
+            {
+              "de": "eins",
+              "en": "one",
+              "type": "number"
+            },
+            {
+              "de": "zwölf",
+              "en": "twelve",
+              "type": "number"
+            },
+            {
+              "de": "der Januar",
+              "en": "January",
+              "type": "month"
+            }
+          ],
+          "phrases": [
+            {
+              "de": "Meine Telefonnummer ist ...",
+              "en": "My phone number is ...",
+              "context": "contact"
+            },
+            {
+              "de": "Heute ist der dritte Mai.",
+              "en": "Today is the third of May.",
+              "context": "date"
+            },
+            {
+              "de": "Wie alt sind Sie?",
+              "en": "How old are you?",
+              "context": "formal"
+            }
+          ],
+          "exercises": [
+            {
+              "type": "speaking",
+              "prompt": "Say your phone number digit by digit in German."
+            },
+            {
+              "type": "writing",
+              "prompt": "Write today's date and your birthday in German."
+            }
+          ],
+          "quiz": [
+            {
+              "id": "a1-day-03-q1",
+              "prompt": "Which pronoun is formal you?",
+              "choices": [
+                "du",
+                "ihr",
+                "Sie",
+                "wir"
+              ],
+              "answer": "Sie",
+              "explanation": "Capitalized Sie is formal you."
+            },
+            {
+              "id": "a1-day-03-q2",
+              "prompt": "What does zwölf mean?",
+              "choices": [
+                "two",
+                "twelve",
+                "twenty",
+                "ten"
+              ],
+              "answer": "twelve",
+              "explanation": "Zwölf is twelve."
+            }
+          ],
+          "checklist": [
+            {
+              "id": "watch",
+              "label": "Watch pronouns and numbers",
+              "minutes": 41
+            },
+            {
+              "id": "notes",
+              "label": "Review numbers and months",
+              "minutes": 25
+            },
+            {
+              "id": "flashcards",
+              "label": "Practice pronoun flashcards",
+              "minutes": 20
+            },
+            {
+              "id": "quiz",
+              "label": "Complete pronoun quiz",
+              "minutes": 10
+            }
+          ],
+          "reviewPrompt": "Say age, phone number, and date."
+        },
+        {
+          "id": "a1-day-04",
+          "level": "a1",
+          "day": 4,
+          "chapterId": "a1-ch04",
+          "title": "Sentence Structure and Present Verbs",
+          "focus": "Verb-second word order",
+          "durationMinutes": 135,
+          "video": {
+            "source": "A1 transcript",
+            "timestampStart": "02:12:00",
+            "timestampEnd": "03:03:00",
+            "watchMinutes": 51
+          },
+          "sourceRefs": [
+            {
+              "file": "A1/A1 German Transcript for youtube video.pdf",
+              "pages": "52-72",
+              "timestamp": "02:12:00-03:03:00"
+            }
+          ],
+          "objectives": [
+            "Build simple V2 German sentences.",
+            "Conjugate regular verbs in present tense.",
+            "Negate with nicht and kein."
+          ],
+          "grammar": [
+            {
+              "title": "Verb-second structure",
+              "explanation": "In a main clause, the conjugated verb usually stands in position two. The subject can be first or after the verb, but the verb stays second.",
+              "examples": [
+                {
+                  "de": "Ich lerne heute Deutsch.",
+                  "en": "I am learning German today."
+                },
+                {
+                  "de": "Heute lerne ich Deutsch.",
+                  "en": "Today I am learning German."
+                }
+              ]
+            }
+          ],
+          "vocabulary": [
+            {
+              "de": "lernen",
+              "en": "to learn",
+              "type": "verb"
+            },
+            {
+              "de": "machen",
+              "en": "to do / make",
+              "type": "verb"
+            },
+            {
+              "de": "arbeiten",
+              "en": "to work",
+              "type": "verb"
+            },
+            {
+              "de": "wohnen",
+              "en": "to live",
+              "type": "verb"
+            },
+            {
+              "de": "nicht",
+              "en": "not",
+              "type": "negation"
+            },
+            {
+              "de": "kein",
+              "en": "no / not a",
+              "type": "negation"
+            },
+            {
+              "de": "die Uhrzeit",
+              "en": "time of day",
+              "type": "noun"
+            },
+            {
+              "de": "bezahlen",
+              "en": "to pay",
+              "type": "verb"
+            }
+          ],
+          "phrases": [
+            {
+              "de": "Ich lerne jeden Tag.",
+              "en": "I study every day.",
+              "context": "routine"
+            },
+            {
+              "de": "Ich habe keine Zeit.",
+              "en": "I have no time.",
+              "context": "negation"
+            },
+            {
+              "de": "Kann ich bitte bezahlen?",
+              "en": "Can I please pay?",
+              "context": "restaurant"
+            }
+          ],
+          "exercises": [
+            {
+              "type": "writing",
+              "prompt": "Write five V2 sentences. Put a time word first in two of them."
+            },
+            {
+              "type": "grammar",
+              "prompt": "Negate these: Ich habe Zeit. Ich lerne heute. Das ist ein Buch."
+            }
+          ],
+          "quiz": [
+            {
+              "id": "a1-day-04-q1",
+              "prompt": "In Heute lerne ich Deutsch, which position is lerne?",
+              "choices": [
+                "first",
+                "second",
+                "third",
+                "last"
+              ],
+              "answer": "second",
+              "explanation": "The conjugated verb remains in second position."
+            },
+            {
+              "id": "a1-day-04-q2",
+              "prompt": "Which negates a noun?",
+              "choices": [
+                "nicht",
+                "kein",
+                "und",
+                "aber"
+              ],
+              "answer": "kein",
+              "explanation": "Kein negates nouns, while nicht commonly negates verbs, adjectives, or clauses."
+            }
+          ],
+          "checklist": [
+            {
+              "id": "watch",
+              "label": "Watch sentence structure segment",
+              "minutes": 51
+            },
+            {
+              "id": "notes",
+              "label": "Review present tense endings",
+              "minutes": 30
+            },
+            {
+              "id": "flashcards",
+              "label": "Practice verb cards",
+              "minutes": 20
+            },
+            {
+              "id": "quiz",
+              "label": "Complete V2 quiz",
+              "minutes": 10
+            }
+          ],
+          "reviewPrompt": "Explain V2 word order in your own words."
+        },
+        {
+          "id": "a1-day-05",
+          "level": "a1",
+          "day": 5,
+          "chapterId": "a1-ch05",
+          "title": "Questions, Time, Weather",
+          "focus": "Asking for information",
+          "durationMinutes": 120,
+          "video": {
+            "source": "A1 transcript",
+            "timestampStart": "03:03:00",
+            "timestampEnd": "03:49:00",
+            "watchMinutes": 46
+          },
+          "sourceRefs": [
+            {
+              "file": "A1/A1 German Transcript for youtube video.pdf",
+              "pages": "72-91",
+              "timestamp": "03:03:00-03:49:00"
+            }
+          ],
+          "objectives": [
+            "Ask yes-no questions by moving the verb first.",
+            "Use W-question words.",
+            "Talk about weather and seasons."
+          ],
+          "grammar": [
+            {
+              "title": "Question word order",
+              "explanation": "Yes-no questions start with the conjugated verb. W-questions start with a question word, then the conjugated verb.",
+              "examples": [
+                {
+                  "de": "Lernen Sie Deutsch?",
+                  "en": "Are you learning German?"
+                },
+                {
+                  "de": "Wo wohnen Sie?",
+                  "en": "Where do you live?"
+                }
+              ]
+            }
+          ],
+          "vocabulary": [
+            {
+              "de": "wer",
+              "en": "who",
+              "type": "question"
+            },
+            {
+              "de": "was",
+              "en": "what",
+              "type": "question"
+            },
+            {
+              "de": "wo",
+              "en": "where",
+              "type": "question"
+            },
+            {
+              "de": "wann",
+              "en": "when",
+              "type": "question"
+            },
+            {
+              "de": "um acht Uhr",
+              "en": "at eight o'clock",
+              "type": "time"
+            },
+            {
+              "de": "der Frühling",
+              "en": "spring",
+              "type": "season"
+            },
+            {
+              "de": "der Sommer",
+              "en": "summer",
+              "type": "season"
+            },
+            {
+              "de": "regnen",
+              "en": "to rain",
+              "type": "weather"
+            }
+          ],
+          "phrases": [
+            {
+              "de": "Wie ist das Wetter?",
+              "en": "How is the weather?",
+              "context": "weather"
+            },
+            {
+              "de": "Wann beginnt der Kurs?",
+              "en": "When does the course start?",
+              "context": "time"
+            },
+            {
+              "de": "Kommen Sie aus Deutschland?",
+              "en": "Do you come from Germany?",
+              "context": "yes-no question"
+            }
+          ],
+          "exercises": [
+            {
+              "type": "writing",
+              "prompt": "Write six questions: two yes-no questions and four W-questions."
+            },
+            {
+              "type": "speaking",
+              "prompt": "Describe today's weather and the current season."
+            }
+          ],
+          "quiz": [
+            {
+              "id": "a1-day-05-q1",
+              "prompt": "Which question begins with the verb?",
+              "choices": [
+                "Wo wohnen Sie?",
+                "Was machen Sie?",
+                "Lernen Sie Deutsch?",
+                "Wann beginnt der Kurs?"
+              ],
+              "answer": "Lernen Sie Deutsch?",
+              "explanation": "Yes-no questions begin with the conjugated verb."
+            },
+            {
+              "id": "a1-day-05-q2",
+              "prompt": "What does wann mean?",
+              "choices": [
+                "where",
+                "when",
+                "why",
+                "who"
+              ],
+              "answer": "when",
+              "explanation": "Wann asks about time."
+            }
+          ],
+          "checklist": [
+            {
+              "id": "watch",
+              "label": "Watch question segment",
+              "minutes": 46
+            },
+            {
+              "id": "notes",
+              "label": "Review W-questions",
+              "minutes": 25
+            },
+            {
+              "id": "flashcards",
+              "label": "Practice question cards",
+              "minutes": 20
+            },
+            {
+              "id": "quiz",
+              "label": "Complete question quiz",
+              "minutes": 10
+            }
+          ],
+          "reviewPrompt": "Ask a learner five questions in German."
+        },
+        {
+          "id": "a1-day-06",
+          "level": "a1",
+          "day": 6,
+          "chapterId": "a1-ch06",
+          "title": "Adjectives and Colors",
+          "focus": "Describing people and objects",
+          "durationMinutes": 110,
+          "video": {
+            "source": "A1 transcript",
+            "timestampStart": "03:49:00",
+            "timestampEnd": "04:35:00",
+            "watchMinutes": 46
+          },
+          "sourceRefs": [
+            {
+              "file": "A1/A1 German Transcript for youtube video.pdf",
+              "pages": "91-111",
+              "timestamp": "03:49:00-04:35:00"
+            },
+            {
+              "file": "A1/Common-German-Adjektiv-with-Examples.pdf",
+              "pages": "sample",
+              "note": "Common adjective examples"
+            }
+          ],
+          "objectives": [
+            "Use adjectives after sein.",
+            "Recognize basic adjective endings before nouns.",
+            "Name common colors."
+          ],
+          "grammar": [
+            {
+              "title": "Predicate adjectives",
+              "explanation": "When an adjective comes after sein, bleiben, or werden, it does not take an ending at A1: Das Auto ist rot.",
+              "examples": [
+                {
+                  "de": "Der Kaffee ist heiß.",
+                  "en": "The coffee is hot."
+                },
+                {
+                  "de": "Die Tasche ist neu.",
+                  "en": "The bag is new."
+                }
+              ]
+            }
+          ],
+          "vocabulary": [
+            {
+              "de": "groß",
+              "en": "big / tall",
+              "type": "adjective"
+            },
+            {
+              "de": "klein",
+              "en": "small",
+              "type": "adjective"
+            },
+            {
+              "de": "alt",
+              "en": "old",
+              "type": "adjective"
+            },
+            {
+              "de": "neu",
+              "en": "new",
+              "type": "adjective"
+            },
+            {
+              "de": "rot",
+              "en": "red",
+              "type": "color"
+            },
+            {
+              "de": "blau",
+              "en": "blue",
+              "type": "color"
+            },
+            {
+              "de": "grün",
+              "en": "green",
+              "type": "color"
+            },
+            {
+              "de": "schwarz",
+              "en": "black",
+              "type": "color"
+            }
+          ],
+          "phrases": [
+            {
+              "de": "Das ist sehr schön.",
+              "en": "That is very beautiful.",
+              "context": "opinion"
+            },
+            {
+              "de": "Ich suche eine blaue Tasche.",
+              "en": "I am looking for a blue bag.",
+              "context": "shopping"
+            },
+            {
+              "de": "Der Raum ist hell.",
+              "en": "The room is bright.",
+              "context": "description"
+            }
+          ],
+          "exercises": [
+            {
+              "type": "description",
+              "prompt": "Describe five objects around you using colors and size adjectives."
+            },
+            {
+              "type": "contrast",
+              "prompt": "Write three pairs: Das ist groß, aber das ist klein."
+            }
+          ],
+          "quiz": [
+            {
+              "id": "a1-day-06-q1",
+              "prompt": "Which means new?",
+              "choices": [
+                "alt",
+                "neu",
+                "klein",
+                "grün"
+              ],
+              "answer": "neu",
+              "explanation": "Neu means new."
+            },
+            {
+              "id": "a1-day-06-q2",
+              "prompt": "In Der Kaffee ist heiß, does heiß need an ending?",
+              "choices": [
+                "Yes, always",
+                "No, not after ist",
+                "Only in plural",
+                "Only with der"
+              ],
+              "answer": "No, not after ist",
+              "explanation": "Predicate adjectives after sein do not take endings."
+            }
+          ],
+          "checklist": [
+            {
+              "id": "watch",
+              "label": "Watch adjectives segment",
+              "minutes": 46
+            },
+            {
+              "id": "notes",
+              "label": "Review color and adjective notes",
+              "minutes": 20
+            },
+            {
+              "id": "flashcards",
+              "label": "Practice adjective flashcards",
+              "minutes": 20
+            },
+            {
+              "id": "quiz",
+              "label": "Complete adjective quiz",
+              "minutes": 10
+            }
+          ],
+          "reviewPrompt": "Describe your room in five German sentences."
+        },
+        {
+          "id": "a1-day-07",
+          "level": "a1",
+          "day": 7,
+          "chapterId": "a1-ch07",
+          "title": "Modal and Separable Verbs",
+          "focus": "Daily routine with verb brackets",
+          "durationMinutes": 135,
+          "video": {
+            "source": "A1 transcript",
+            "timestampStart": "04:35:00",
+            "timestampEnd": "05:23:00",
+            "watchMinutes": 48
+          },
+          "sourceRefs": [
+            {
+              "file": "A1/A1 German Transcript for youtube video.pdf",
+              "pages": "111-133",
+              "timestamp": "04:35:00-05:23:00"
+            },
+            {
+              "file": "A1/Commonly-Used-Trennbare-Verben.pdf",
+              "pages": "sample",
+              "note": "Separable verbs list"
+            }
+          ],
+          "objectives": [
+            "Use können, müssen, and wollen in present tense.",
+            "Place the second verb at the end after a modal verb.",
+            "Use separable verbs in daily routine."
+          ],
+          "grammar": [
+            {
+              "title": "Modal verb bracket",
+              "explanation": "A modal verb is conjugated in position two. The main verb goes to the end in infinitive form: Ich muss heute arbeiten.",
+              "examples": [
+                {
+                  "de": "Ich kann Deutsch sprechen.",
+                  "en": "I can speak German."
+                },
+                {
+                  "de": "Ich stehe um sieben Uhr auf.",
+                  "en": "I get up at seven o'clock."
+                }
+              ]
+            }
+          ],
+          "vocabulary": [
+            {
+              "de": "können",
+              "en": "can / be able to",
+              "type": "modal"
+            },
+            {
+              "de": "müssen",
+              "en": "must / have to",
+              "type": "modal"
+            },
+            {
+              "de": "wollen",
+              "en": "to want",
+              "type": "modal"
+            },
+            {
+              "de": "aufstehen",
+              "en": "to get up",
+              "type": "separable verb"
+            },
+            {
+              "de": "einkaufen",
+              "en": "to shop",
+              "type": "separable verb"
+            },
+            {
+              "de": "anrufen",
+              "en": "to call",
+              "type": "separable verb"
+            },
+            {
+              "de": "frühstücken",
+              "en": "to have breakfast",
+              "type": "verb"
+            },
+            {
+              "de": "schlafen",
+              "en": "to sleep",
+              "type": "verb"
+            }
+          ],
+          "phrases": [
+            {
+              "de": "Ich muss früh aufstehen.",
+              "en": "I have to get up early.",
+              "context": "routine"
+            },
+            {
+              "de": "Kannst du mich anrufen?",
+              "en": "Can you call me?",
+              "context": "informal"
+            },
+            {
+              "de": "Ich will heute Deutsch lernen.",
+              "en": "I want to learn German today.",
+              "context": "goal"
+            }
+          ],
+          "exercises": [
+            {
+              "type": "routine",
+              "prompt": "Write your daily routine with three separable verbs."
+            },
+            {
+              "type": "grammar",
+              "prompt": "Rewrite five sentences using muss, kann, or will."
+            }
+          ],
+          "quiz": [
+            {
+              "id": "a1-day-07-q1",
+              "prompt": "Where does sprechen go in Ich kann Deutsch sprechen?",
+              "choices": [
+                "first",
+                "second",
+                "after Deutsch at the end",
+                "before Ich"
+              ],
+              "answer": "after Deutsch at the end",
+              "explanation": "The infinitive goes to the end after a modal verb."
+            },
+            {
+              "id": "a1-day-07-q2",
+              "prompt": "Which verb is separable?",
+              "choices": [
+                "lernen",
+                "aufstehen",
+                "wohnen",
+                "sein"
+              ],
+              "answer": "aufstehen",
+              "explanation": "Aufstehen splits in present tense: Ich stehe auf."
+            }
+          ],
+          "checklist": [
+            {
+              "id": "watch",
+              "label": "Watch modal and separable verbs",
+              "minutes": 48
+            },
+            {
+              "id": "notes",
+              "label": "Review daily routine examples",
+              "minutes": 30
+            },
+            {
+              "id": "flashcards",
+              "label": "Practice verb cards",
+              "minutes": 20
+            },
+            {
+              "id": "quiz",
+              "label": "Complete modal quiz",
+              "minutes": 10
+            }
+          ],
+          "reviewPrompt": "Say your morning routine from memory."
+        },
+        {
+          "id": "a1-day-08",
+          "level": "a1",
+          "day": 8,
+          "chapterId": "a1-ch07",
+          "title": "A1 Foundation Review",
+          "focus": "Chapters 1-7 consolidation",
+          "durationMinutes": 90,
+          "video": {
+            "source": "A1 notes",
+            "timestampStart": "00:11:20",
+            "timestampEnd": "05:23:00",
+            "watchMinutes": 0
+          },
+          "sourceRefs": [
+            {
+              "file": "A1/Complete-A1-Course-Notes.pdf",
+              "pages": "review across chapters 1-7",
+              "note": "Review day"
+            }
+          ],
+          "objectives": [
+            "Review greetings, articles, pronouns, sentence structure, questions, adjectives, and verbs.",
+            "Prepare for the second half of A1.",
+            "Find weak flashcards due for repetition."
+          ],
+          "grammar": [
+            {
+              "title": "A1 core sentence pattern",
+              "explanation": "Most early German sentences can be built with subject + conjugated verb + extra information. For questions, move the verb first or use a W-word before the verb.",
+              "examples": [
+                {
+                  "de": "Ich wohne in Hamburg.",
+                  "en": "I live in Hamburg."
+                },
+                {
+                  "de": "Wohnst du in Hamburg?",
+                  "en": "Do you live in Hamburg?"
+                }
+              ]
+            }
+          ],
+          "vocabulary": [
+            {
+              "de": "wiederholen",
+              "en": "to repeat",
+              "type": "verb"
+            },
+            {
+              "de": "üben",
+              "en": "to practice",
+              "type": "verb"
+            },
+            {
+              "de": "der Fehler",
+              "en": "mistake",
+              "type": "noun"
+            },
+            {
+              "de": "die Frage",
+              "en": "question",
+              "type": "noun"
+            },
+            {
+              "de": "die Antwort",
+              "en": "answer",
+              "type": "noun"
+            },
+            {
+              "de": "noch einmal",
+              "en": "one more time",
+              "type": "phrase"
+            }
+          ],
+          "phrases": [
+            {
+              "de": "Ich möchte das wiederholen.",
+              "en": "I would like to repeat that.",
+              "context": "study"
+            },
+            {
+              "de": "Ich habe eine Frage.",
+              "en": "I have a question.",
+              "context": "classroom"
+            },
+            {
+              "de": "Das ist mein Fehler.",
+              "en": "That is my mistake.",
+              "context": "repair"
+            }
+          ],
+          "exercises": [
+            {
+              "type": "review",
+              "prompt": "Record a one-minute self-introduction using name, age, city, language, and routine."
+            },
+            {
+              "type": "flashcards",
+              "prompt": "Review every due flashcard until no due cards remain."
+            }
+          ],
+          "quiz": [
+            {
+              "id": "a1-day-08-q1",
+              "prompt": "What is the normal position of the conjugated verb in a main clause?",
+              "choices": [
+                "first",
+                "second",
+                "last",
+                "never fixed"
+              ],
+              "answer": "second",
+              "explanation": "German main clauses use verb-second order."
+            },
+            {
+              "id": "a1-day-08-q2",
+              "prompt": "Which is formal?",
+              "choices": [
+                "Wie geht es dir?",
+                "Wie geht es Ihnen?",
+                "Wie geht's?",
+                "Na?"
+              ],
+              "answer": "Wie geht es Ihnen?",
+              "explanation": "Ihnen belongs to formal Sie."
+            }
+          ],
+          "checklist": [
+            {
+              "id": "watch",
+              "label": "Skim chapter timestamps",
+              "minutes": 10
+            },
+            {
+              "id": "notes",
+              "label": "Review weak notes",
+              "minutes": 30
+            },
+            {
+              "id": "flashcards",
+              "label": "Clear due flashcards",
+              "minutes": 30
+            },
+            {
+              "id": "quiz",
+              "label": "Complete review quiz",
+              "minutes": 10
+            }
+          ],
+          "reviewPrompt": "Explain what you can now do in German."
+        },
+        {
+          "id": "a1-day-09",
+          "level": "a1",
+          "day": 9,
+          "chapterId": "a1-ch08",
+          "title": "Past Tense Basics and Transport",
+          "focus": "Talking about yesterday and movement",
+          "durationMinutes": 120,
+          "video": {
+            "source": "A1 transcript",
+            "timestampStart": "05:23:00",
+            "timestampEnd": "05:37:00",
+            "watchMinutes": 14
+          },
+          "sourceRefs": [
+            {
+              "file": "A1/A1 German Transcript for youtube video.pdf",
+              "pages": "133-141",
+              "timestamp": "05:23:00-05:37:00"
+            }
+          ],
+          "objectives": [
+            "Recognize past forms of sein and haben.",
+            "Use basic transport vocabulary.",
+            "Make a simple appointment or plan."
+          ],
+          "grammar": [
+            {
+              "title": "War and hatte",
+              "explanation": "In spoken German, sein and haben are often used in simple past: ich war and ich hatte. This is common even at A1.",
+              "examples": [
+                {
+                  "de": "Ich war gestern zu Hause.",
+                  "en": "I was at home yesterday."
+                },
+                {
+                  "de": "Ich hatte keine Zeit.",
+                  "en": "I had no time."
+                }
+              ]
+            }
+          ],
+          "vocabulary": [
+            {
+              "de": "gestern",
+              "en": "yesterday",
+              "type": "time"
+            },
+            {
+              "de": "ich war",
+              "en": "I was",
+              "type": "past"
+            },
+            {
+              "de": "ich hatte",
+              "en": "I had",
+              "type": "past"
+            },
+            {
+              "de": "der Bahnhof",
+              "en": "train station",
+              "type": "transport"
+            },
+            {
+              "de": "der Bus",
+              "en": "bus",
+              "type": "transport"
+            },
+            {
+              "de": "die U-Bahn",
+              "en": "subway",
+              "type": "transport"
+            },
+            {
+              "de": "der Termin",
+              "en": "appointment",
+              "type": "noun"
+            },
+            {
+              "de": "planen",
+              "en": "to plan",
+              "type": "verb"
+            }
+          ],
+          "phrases": [
+            {
+              "de": "Ich war gestern im Büro.",
+              "en": "I was in the office yesterday.",
+              "context": "past"
+            },
+            {
+              "de": "Ich fahre mit dem Bus.",
+              "en": "I travel by bus.",
+              "context": "transport"
+            },
+            {
+              "de": "Ich möchte einen Termin machen.",
+              "en": "I would like to make an appointment.",
+              "context": "planning"
+            }
+          ],
+          "exercises": [
+            {
+              "type": "writing",
+              "prompt": "Write four sentences about yesterday using war and hatte."
+            },
+            {
+              "type": "dialogue",
+              "prompt": "Create a short dialogue for making an appointment."
+            }
+          ],
+          "quiz": [
+            {
+              "id": "a1-day-09-q1",
+              "prompt": "What is ich war?",
+              "choices": [
+                "I have",
+                "I was",
+                "I will",
+                "I can"
+              ],
+              "answer": "I was",
+              "explanation": "War is the simple past of sein."
+            },
+            {
+              "id": "a1-day-09-q2",
+              "prompt": "Which word means appointment?",
+              "choices": [
+                "der Termin",
+                "der Bahnhof",
+                "die U-Bahn",
+                "der Bus"
+              ],
+              "answer": "der Termin",
+              "explanation": "Der Termin means appointment."
+            }
+          ],
+          "checklist": [
+            {
+              "id": "watch",
+              "label": "Watch past and transport segment",
+              "minutes": 14
+            },
+            {
+              "id": "notes",
+              "label": "Review war and hatte",
+              "minutes": 25
+            },
+            {
+              "id": "flashcards",
+              "label": "Practice transport cards",
+              "minutes": 20
+            },
+            {
+              "id": "quiz",
+              "label": "Complete past tense quiz",
+              "minutes": 10
+            }
+          ],
+          "reviewPrompt": "Say where you were yesterday."
+        },
+        {
+          "id": "a1-day-10",
+          "level": "a1",
+          "day": 10,
+          "chapterId": "a1-ch09",
+          "title": "Perfekt and Apartment Talk",
+          "focus": "Conversational past",
+          "durationMinutes": 135,
+          "video": {
+            "source": "A1 transcript",
+            "timestampStart": "05:37:00",
+            "timestampEnd": "05:59:00",
+            "watchMinutes": 22
+          },
+          "sourceRefs": [
+            {
+              "file": "A1/A1 German Transcript for youtube video.pdf",
+              "pages": "141-151",
+              "timestamp": "05:37:00-05:59:00"
+            },
+            {
+              "file": "A1/30-Commonly-used-Partizip-2-Verbs-in-German.pdf",
+              "pages": "sample",
+              "note": "Participle list"
+            }
+          ],
+          "objectives": [
+            "Form basic Perfekt with haben.",
+            "Recognize common Partizip II forms.",
+            "Talk about an apartment and weekend."
+          ],
+          "grammar": [
+            {
+              "title": "Perfekt with haben",
+              "explanation": "The spoken past often uses haben + Partizip II. The participle moves to the end of the sentence.",
+              "examples": [
+                {
+                  "de": "Ich habe Deutsch gelernt.",
+                  "en": "I learned German."
+                },
+                {
+                  "de": "Wir haben am Wochenende gekocht.",
+                  "en": "We cooked on the weekend."
+                }
+              ]
+            }
+          ],
+          "vocabulary": [
+            {
+              "de": "gelernt",
+              "en": "learned",
+              "type": "participle"
+            },
+            {
+              "de": "gemacht",
+              "en": "done / made",
+              "type": "participle"
+            },
+            {
+              "de": "gekauft",
+              "en": "bought",
+              "type": "participle"
+            },
+            {
+              "de": "die Wohnung",
+              "en": "apartment",
+              "type": "housing"
+            },
+            {
+              "de": "das Zimmer",
+              "en": "room",
+              "type": "housing"
+            },
+            {
+              "de": "die Küche",
+              "en": "kitchen",
+              "type": "housing"
+            },
+            {
+              "de": "das Wochenende",
+              "en": "weekend",
+              "type": "time"
+            },
+            {
+              "de": "kochen",
+              "en": "to cook",
+              "type": "verb"
+            }
+          ],
+          "phrases": [
+            {
+              "de": "Was haben Sie am Wochenende gemacht?",
+              "en": "What did you do on the weekend?",
+              "context": "past"
+            },
+            {
+              "de": "Die Wohnung hat zwei Zimmer.",
+              "en": "The apartment has two rooms.",
+              "context": "housing"
+            },
+            {
+              "de": "Ich habe eingekauft.",
+              "en": "I went shopping.",
+              "context": "past"
+            }
+          ],
+          "exercises": [
+            {
+              "type": "writing",
+              "prompt": "Write five Perfekt sentences about your weekend."
+            },
+            {
+              "type": "description",
+              "prompt": "Describe an apartment using at least four room words."
+            }
+          ],
+          "quiz": [
+            {
+              "id": "a1-day-10-q1",
+              "prompt": "Where does gelernt go in Ich habe Deutsch gelernt?",
+              "choices": [
+                "first",
+                "second",
+                "end",
+                "after Ich"
+              ],
+              "answer": "end",
+              "explanation": "The Partizip II goes to the sentence end."
+            },
+            {
+              "id": "a1-day-10-q2",
+              "prompt": "Which means apartment?",
+              "choices": [
+                "die Wohnung",
+                "die Küche",
+                "das Wochenende",
+                "das Zimmer"
+              ],
+              "answer": "die Wohnung",
+              "explanation": "Die Wohnung is apartment."
+            }
+          ],
+          "checklist": [
+            {
+              "id": "watch",
+              "label": "Watch Perfekt segment",
+              "minutes": 22
+            },
+            {
+              "id": "notes",
+              "label": "Review participle examples",
+              "minutes": 30
+            },
+            {
+              "id": "flashcards",
+              "label": "Practice Perfekt cards",
+              "minutes": 20
+            },
+            {
+              "id": "quiz",
+              "label": "Complete Perfekt quiz",
+              "minutes": 10
+            }
+          ],
+          "reviewPrompt": "Tell a partner what you did last weekend."
+        },
+        {
+          "id": "a1-day-11",
+          "level": "a1",
+          "day": 11,
+          "chapterId": "a1-ch10",
+          "title": "Accusative and Professions",
+          "focus": "Direct objects and work identity",
+          "durationMinutes": 120,
+          "video": {
+            "source": "A1 transcript",
+            "timestampStart": "05:59:00",
+            "timestampEnd": "06:26:00",
+            "watchMinutes": 27
+          },
+          "sourceRefs": [
+            {
+              "file": "A1/A1 German Transcript for youtube video.pdf",
+              "pages": "151-164",
+              "timestamp": "05:59:00-06:26:00"
+            },
+            {
+              "file": "A1/List-of-Verbs-with-Akkusativ.pdf",
+              "pages": "sample",
+              "note": "Akkusativ verb list"
+            }
+          ],
+          "objectives": [
+            "Understand the accusative as direct object.",
+            "Change der to den for masculine objects.",
+            "Talk about your profession."
+          ],
+          "grammar": [
+            {
+              "title": "Accusative articles",
+              "explanation": "Only masculine definite article changes visibly in the accusative: der becomes den. Die and das stay the same.",
+              "examples": [
+                {
+                  "de": "Ich kaufe den Kaffee.",
+                  "en": "I buy the coffee."
+                },
+                {
+                  "de": "Ich suche eine Stelle.",
+                  "en": "I am looking for a position."
+                }
+              ]
+            }
+          ],
+          "vocabulary": [
+            {
+              "de": "der Beruf",
+              "en": "profession",
+              "type": "work"
+            },
+            {
+              "de": "die Stelle",
+              "en": "position / job",
+              "type": "work"
+            },
+            {
+              "de": "der Arzt",
+              "en": "doctor",
+              "type": "profession"
+            },
+            {
+              "de": "die Lehrerin",
+              "en": "teacher",
+              "type": "profession"
+            },
+            {
+              "de": "der Ingenieur",
+              "en": "engineer",
+              "type": "profession"
+            },
+            {
+              "de": "suchen",
+              "en": "to search for",
+              "type": "verb"
+            },
+            {
+              "de": "brauchen",
+              "en": "to need",
+              "type": "verb"
+            },
+            {
+              "de": "finden",
+              "en": "to find",
+              "type": "verb"
+            }
+          ],
+          "phrases": [
+            {
+              "de": "Was sind Sie von Beruf?",
+              "en": "What is your profession?",
+              "context": "work"
+            },
+            {
+              "de": "Ich bin Ingenieur.",
+              "en": "I am an engineer.",
+              "context": "work"
+            },
+            {
+              "de": "Ich suche eine Stelle in Berlin.",
+              "en": "I am looking for a job in Berlin.",
+              "context": "work"
+            }
+          ],
+          "exercises": [
+            {
+              "type": "grammar",
+              "prompt": "Change der to den where needed: Ich kaufe der Kaffee. Ich brauche der Computer."
+            },
+            {
+              "type": "speaking",
+              "prompt": "Say your profession and one job goal."
+            }
+          ],
+          "quiz": [
+            {
+              "id": "a1-day-11-q1",
+              "prompt": "Which article is accusative masculine definite?",
+              "choices": [
+                "der",
+                "den",
+                "dem",
+                "des"
+              ],
+              "answer": "den",
+              "explanation": "Der changes to den in masculine accusative."
+            },
+            {
+              "id": "a1-day-11-q2",
+              "prompt": "What does die Stelle mean?",
+              "choices": [
+                "the place/job position",
+                "the city",
+                "the question",
+                "the answer"
+              ],
+              "answer": "the place/job position",
+              "explanation": "Die Stelle can mean place or job position."
+            }
+          ],
+          "checklist": [
+            {
+              "id": "watch",
+              "label": "Watch accusative segment",
+              "minutes": 27
+            },
+            {
+              "id": "notes",
+              "label": "Review accusative chart",
+              "minutes": 30
+            },
+            {
+              "id": "flashcards",
+              "label": "Practice work flashcards",
+              "minutes": 20
+            },
+            {
+              "id": "quiz",
+              "label": "Complete accusative quiz",
+              "minutes": 10
+            }
+          ],
+          "reviewPrompt": "Talk about your job in three sentences."
+        },
+        {
+          "id": "a1-day-12",
+          "level": "a1",
+          "day": 12,
+          "chapterId": "a1-ch11",
+          "title": "Possessives and Clothing",
+          "focus": "Mine, yours, and shopping for clothes",
+          "durationMinutes": 115,
+          "video": {
+            "source": "A1 transcript",
+            "timestampStart": "06:26:00",
+            "timestampEnd": "06:43:00",
+            "watchMinutes": 17
+          },
+          "sourceRefs": [
+            {
+              "file": "A1/A1 German Transcript for youtube video.pdf",
+              "pages": "164-172",
+              "timestamp": "06:26:00-06:43:00"
+            }
+          ],
+          "objectives": [
+            "Use mein, dein, and Ihr.",
+            "Recognize possessives in nominative and accusative.",
+            "Ask for clothing sizes and colors."
+          ],
+          "grammar": [
+            {
+              "title": "Possessive articles",
+              "explanation": "Possessive articles behave like ein words. Mein means my, dein means your informal, Ihr means your formal.",
+              "examples": [
+                {
+                  "de": "Das ist mein Mantel.",
+                  "en": "That is my coat."
+                },
+                {
+                  "de": "Ich suche meine Jacke.",
+                  "en": "I am looking for my jacket."
+                }
+              ]
+            }
+          ],
+          "vocabulary": [
+            {
+              "de": "mein",
+              "en": "my",
+              "type": "possessive"
+            },
+            {
+              "de": "dein",
+              "en": "your informal",
+              "type": "possessive"
+            },
+            {
+              "de": "Ihr",
+              "en": "your formal",
+              "type": "possessive"
+            },
+            {
+              "de": "die Jacke",
+              "en": "jacket",
+              "type": "clothing"
+            },
+            {
+              "de": "die Hose",
+              "en": "pants",
+              "type": "clothing"
+            },
+            {
+              "de": "das Hemd",
+              "en": "shirt",
+              "type": "clothing"
+            },
+            {
+              "de": "die Größe",
+              "en": "size",
+              "type": "shopping"
+            },
+            {
+              "de": "anprobieren",
+              "en": "to try on",
+              "type": "verb"
+            }
+          ],
+          "phrases": [
+            {
+              "de": "Welche Größe haben Sie?",
+              "en": "What size do you have?",
+              "context": "shopping"
+            },
+            {
+              "de": "Kann ich das anprobieren?",
+              "en": "Can I try that on?",
+              "context": "shopping"
+            },
+            {
+              "de": "Das ist nicht meine Jacke.",
+              "en": "That is not my jacket.",
+              "context": "possessive"
+            }
+          ],
+          "exercises": [
+            {
+              "type": "writing",
+              "prompt": "Label five belongings using mein/meine."
+            },
+            {
+              "type": "dialogue",
+              "prompt": "Write a clothing shop dialogue with size, color, and price."
+            }
+          ],
+          "quiz": [
+            {
+              "id": "a1-day-12-q1",
+              "prompt": "Which means your formal?",
+              "choices": [
+                "dein",
+                "mein",
+                "Ihr",
+                "sein"
+              ],
+              "answer": "Ihr",
+              "explanation": "Capitalized Ihr is formal your."
+            },
+            {
+              "id": "a1-day-12-q2",
+              "prompt": "What does anprobieren mean?",
+              "choices": [
+                "to buy",
+                "to try on",
+                "to pay",
+                "to search"
+              ],
+              "answer": "to try on",
+              "explanation": "Anprobieren is used for trying on clothes."
+            }
+          ],
+          "checklist": [
+            {
+              "id": "watch",
+              "label": "Watch possessive segment",
+              "minutes": 17
+            },
+            {
+              "id": "notes",
+              "label": "Review clothing vocabulary",
+              "minutes": 25
+            },
+            {
+              "id": "flashcards",
+              "label": "Practice clothing cards",
+              "minutes": 20
+            },
+            {
+              "id": "quiz",
+              "label": "Complete possessive quiz",
+              "minutes": 10
+            }
+          ],
+          "reviewPrompt": "Describe three things you own."
+        },
+        {
+          "id": "a1-day-13",
+          "level": "a1",
+          "day": 13,
+          "chapterId": "a1-ch12",
+          "title": "Dative Intro and Directions",
+          "focus": "Location, movement, and asking the way",
+          "durationMinutes": 120,
+          "video": {
+            "source": "A1 transcript",
+            "timestampStart": "06:43:00",
+            "timestampEnd": "07:07:00",
+            "watchMinutes": 24
+          },
+          "sourceRefs": [
+            {
+              "file": "A1/A1 German Transcript for youtube video.pdf",
+              "pages": "172-183",
+              "timestamp": "06:43:00-07:07:00"
+            },
+            {
+              "file": "A1/List-of-Verbs-with-Dativ.pdf",
+              "pages": "sample",
+              "note": "Dative verb list"
+            }
+          ],
+          "objectives": [
+            "Recognize dative after common prepositions.",
+            "Ask for directions.",
+            "Give simple route instructions."
+          ],
+          "grammar": [
+            {
+              "title": "Dative for location",
+              "explanation": "At A1, learn fixed chunks with dative prepositions: mit dem Bus, in der Stadt, am Bahnhof. Detailed dative work continues in A2.",
+              "examples": [
+                {
+                  "de": "Ich fahre mit dem Bus.",
+                  "en": "I go by bus."
+                },
+                {
+                  "de": "Der Supermarkt ist in der Nähe.",
+                  "en": "The supermarket is nearby."
+                }
+              ]
+            }
+          ],
+          "vocabulary": [
+            {
+              "de": "links",
+              "en": "left",
+              "type": "direction"
+            },
+            {
+              "de": "rechts",
+              "en": "right",
+              "type": "direction"
+            },
+            {
+              "de": "geradeaus",
+              "en": "straight ahead",
+              "type": "direction"
+            },
+            {
+              "de": "die Straße",
+              "en": "street",
+              "type": "place"
+            },
+            {
+              "de": "die Haltestelle",
+              "en": "stop",
+              "type": "transport"
+            },
+            {
+              "de": "in der Nähe",
+              "en": "nearby",
+              "type": "location"
+            },
+            {
+              "de": "mit dem Bus",
+              "en": "by bus",
+              "type": "dative phrase"
+            },
+            {
+              "de": "zu Fuß",
+              "en": "on foot",
+              "type": "movement"
+            }
+          ],
+          "phrases": [
+            {
+              "de": "Wie komme ich zum Bahnhof?",
+              "en": "How do I get to the train station?",
+              "context": "directions"
+            },
+            {
+              "de": "Gehen Sie geradeaus und dann links.",
+              "en": "Go straight ahead and then left.",
+              "context": "directions"
+            },
+            {
+              "de": "Ist das weit von hier?",
+              "en": "Is that far from here?",
+              "context": "directions"
+            }
+          ],
+          "exercises": [
+            {
+              "type": "map",
+              "prompt": "Choose a real place near you and write directions to it in German."
+            },
+            {
+              "type": "speaking",
+              "prompt": "Ask for the train station and answer with two route steps."
+            }
+          ],
+          "quiz": [
+            {
+              "id": "a1-day-13-q1",
+              "prompt": "What does geradeaus mean?",
+              "choices": [
+                "left",
+                "right",
+                "straight ahead",
+                "near"
+              ],
+              "answer": "straight ahead",
+              "explanation": "Geradeaus means straight ahead."
+            },
+            {
+              "id": "a1-day-13-q2",
+              "prompt": "Which phrase means on foot?",
+              "choices": [
+                "mit dem Bus",
+                "zu Fuß",
+                "in der Nähe",
+                "am Bahnhof"
+              ],
+              "answer": "zu Fuß",
+              "explanation": "Zu Fuß means on foot."
+            }
+          ],
+          "checklist": [
+            {
+              "id": "watch",
+              "label": "Watch dative and directions",
+              "minutes": 24
+            },
+            {
+              "id": "notes",
+              "label": "Review direction phrases",
+              "minutes": 25
+            },
+            {
+              "id": "flashcards",
+              "label": "Practice route flashcards",
+              "minutes": 20
+            },
+            {
+              "id": "quiz",
+              "label": "Complete directions quiz",
+              "minutes": 10
+            }
+          ],
+          "reviewPrompt": "Give directions to your nearest supermarket."
+        },
+        {
+          "id": "a1-day-14",
+          "level": "a1",
+          "day": 14,
+          "chapterId": "a1-ch13",
+          "title": "Comparison and Grocery Shopping",
+          "focus": "Comparing prices and frequency",
+          "durationMinutes": 120,
+          "video": {
+            "source": "A1 transcript",
+            "timestampStart": "07:07:00",
+            "timestampEnd": "07:32:00",
+            "watchMinutes": 25
+          },
+          "sourceRefs": [
+            {
+              "file": "A1/A1 German Transcript for youtube video.pdf",
+              "pages": "183-194",
+              "timestamp": "07:07:00-07:32:00"
+            }
+          ],
+          "objectives": [
+            "Use basic comparisons with besser and teurer.",
+            "Use demonstratives like dieser and diese.",
+            "Ask about prices in a grocery store."
+          ],
+          "grammar": [
+            {
+              "title": "Basic comparison",
+              "explanation": "Many comparatives add -er: klein becomes kleiner, billig becomes billiger. Use als for than.",
+              "examples": [
+                {
+                  "de": "Der Apfel ist billiger als die Banane.",
+                  "en": "The apple is cheaper than the banana."
+                },
+                {
+                  "de": "Dieser Käse ist sehr gut.",
+                  "en": "This cheese is very good."
+                }
+              ]
+            }
+          ],
+          "vocabulary": [
+            {
+              "de": "der Apfel",
+              "en": "apple",
+              "type": "grocery"
+            },
+            {
+              "de": "die Banane",
+              "en": "banana",
+              "type": "grocery"
+            },
+            {
+              "de": "der Käse",
+              "en": "cheese",
+              "type": "grocery"
+            },
+            {
+              "de": "das Brot",
+              "en": "bread",
+              "type": "grocery"
+            },
+            {
+              "de": "billig",
+              "en": "cheap",
+              "type": "adjective"
+            },
+            {
+              "de": "teuer",
+              "en": "expensive",
+              "type": "adjective"
+            },
+            {
+              "de": "oft",
+              "en": "often",
+              "type": "frequency"
+            },
+            {
+              "de": "manchmal",
+              "en": "sometimes",
+              "type": "frequency"
+            }
+          ],
+          "phrases": [
+            {
+              "de": "Wie viel kostet das?",
+              "en": "How much does that cost?",
+              "context": "shopping"
+            },
+            {
+              "de": "Das ist zu teuer.",
+              "en": "That is too expensive.",
+              "context": "shopping"
+            },
+            {
+              "de": "Ich kaufe oft Brot.",
+              "en": "I often buy bread.",
+              "context": "frequency"
+            }
+          ],
+          "exercises": [
+            {
+              "type": "shopping",
+              "prompt": "Write a grocery list with articles and prices."
+            },
+            {
+              "type": "comparison",
+              "prompt": "Compare three grocery items using billiger, teurer, or besser."
+            }
+          ],
+          "quiz": [
+            {
+              "id": "a1-day-14-q1",
+              "prompt": "Which means expensive?",
+              "choices": [
+                "billig",
+                "teuer",
+                "oft",
+                "manchmal"
+              ],
+              "answer": "teuer",
+              "explanation": "Teuer means expensive."
+            },
+            {
+              "id": "a1-day-14-q2",
+              "prompt": "Which word means than in comparisons?",
+              "choices": [
+                "als",
+                "und",
+                "oder",
+                "weil"
+              ],
+              "answer": "als",
+              "explanation": "Als is used for unequal comparisons."
+            }
+          ],
+          "checklist": [
+            {
+              "id": "watch",
+              "label": "Watch comparison segment",
+              "minutes": 25
+            },
+            {
+              "id": "notes",
+              "label": "Review grocery vocabulary",
+              "minutes": 25
+            },
+            {
+              "id": "flashcards",
+              "label": "Practice shopping cards",
+              "minutes": 20
+            },
+            {
+              "id": "quiz",
+              "label": "Complete shopping quiz",
+              "minutes": 10
+            }
+          ],
+          "reviewPrompt": "Role-play buying groceries."
+        },
+        {
+          "id": "a1-day-15",
+          "level": "a1",
+          "day": 15,
+          "chapterId": "a1-ch14",
+          "title": "Imperative, Body, Doctor",
+          "focus": "Requests, instructions, and health",
+          "durationMinutes": 135,
+          "video": {
+            "source": "A1 transcript",
+            "timestampStart": "07:32:00",
+            "timestampEnd": "08:05:00",
+            "watchMinutes": 33
+          },
+          "sourceRefs": [
+            {
+              "file": "A1/A1 German Transcript for youtube video.pdf",
+              "pages": "194-208",
+              "timestamp": "07:32:00-08:05:00"
+            }
+          ],
+          "objectives": [
+            "Recognize imperative forms for instructions.",
+            "Name body parts and symptoms.",
+            "Make a simple doctor's appointment."
+          ],
+          "grammar": [
+            {
+              "title": "Imperative requests",
+              "explanation": "The imperative gives instructions or requests. With formal Sie, use the verb plus Sie: Kommen Sie bitte. Informal du often drops -st: Komm bitte.",
+              "examples": [
+                {
+                  "de": "Kommen Sie bitte morgen.",
+                  "en": "Please come tomorrow."
+                },
+                {
+                  "de": "Ruf mich bitte an.",
+                  "en": "Please call me."
+                }
+              ]
+            }
+          ],
+          "vocabulary": [
+            {
+              "de": "der Kopf",
+              "en": "head",
+              "type": "body"
+            },
+            {
+              "de": "der Bauch",
+              "en": "stomach",
+              "type": "body"
+            },
+            {
+              "de": "die Hand",
+              "en": "hand",
+              "type": "body"
+            },
+            {
+              "de": "der Schmerz",
+              "en": "pain",
+              "type": "health"
+            },
+            {
+              "de": "das Fieber",
+              "en": "fever",
+              "type": "health"
+            },
+            {
+              "de": "der Arzttermin",
+              "en": "doctor appointment",
+              "type": "health"
+            },
+            {
+              "de": "kommen",
+              "en": "to come",
+              "type": "verb"
+            },
+            {
+              "de": "nehmen",
+              "en": "to take",
+              "type": "verb"
+            }
+          ],
+          "phrases": [
+            {
+              "de": "Ich habe Kopfschmerzen.",
+              "en": "I have a headache.",
+              "context": "health"
+            },
+            {
+              "de": "Ich brauche einen Arzttermin.",
+              "en": "I need a doctor's appointment.",
+              "context": "health"
+            },
+            {
+              "de": "Nehmen Sie bitte Platz.",
+              "en": "Please take a seat.",
+              "context": "imperative"
+            }
+          ],
+          "exercises": [
+            {
+              "type": "roleplay",
+              "prompt": "Call a doctor's office: greet, state symptom, request appointment, spell your name."
+            },
+            {
+              "type": "grammar",
+              "prompt": "Write five polite imperative requests using Sie."
+            }
+          ],
+          "quiz": [
+            {
+              "id": "a1-day-15-q1",
+              "prompt": "What does Ich habe Kopfschmerzen mean?",
+              "choices": [
+                "I have a headache",
+                "I have a fever",
+                "I need a doctor",
+                "I am tired"
+              ],
+              "answer": "I have a headache",
+              "explanation": "Kopfschmerzen are head pains or headache."
+            },
+            {
+              "id": "a1-day-15-q2",
+              "prompt": "Which is formal imperative?",
+              "choices": [
+                "Komm bitte",
+                "Kommen Sie bitte",
+                "Ich komme",
+                "Du kommst"
+              ],
+              "answer": "Kommen Sie bitte",
+              "explanation": "Formal imperative keeps Sie after the verb."
+            }
+          ],
+          "checklist": [
+            {
+              "id": "watch",
+              "label": "Watch imperative and doctor segment",
+              "minutes": 33
+            },
+            {
+              "id": "notes",
+              "label": "Review body and illness notes",
+              "minutes": 30
+            },
+            {
+              "id": "flashcards",
+              "label": "Practice health flashcards",
+              "minutes": 20
+            },
+            {
+              "id": "quiz",
+              "label": "Complete health quiz",
+              "minutes": 10
+            }
+          ],
+          "reviewPrompt": "Book a doctor appointment aloud."
+        },
+        {
+          "id": "a1-day-16",
+          "level": "a1",
+          "day": 16,
+          "chapterId": "a1-ch14",
+          "title": "Practical A1 Communication Lab",
+          "focus": "Survival scenarios",
+          "durationMinutes": 100,
+          "video": {
+            "source": "A1 notes",
+            "timestampStart": "review",
+            "timestampEnd": "review",
+            "watchMinutes": 0
+          },
+          "sourceRefs": [
+            {
+              "file": "A1/A1-Vocab-and-Phrases-Only-Notes.pdf",
+              "pages": "selected practical phrases",
+              "note": "Scenario review"
+            }
+          ],
+          "objectives": [
+            "Combine greetings, questions, shopping, directions, and health phrases.",
+            "Use repair phrases when communication breaks down.",
+            "Strengthen confidence before the A1 simulation."
+          ],
+          "grammar": [
+            {
+              "title": "Repair phrases",
+              "explanation": "When you get stuck, keep the conversation moving with short repair phrases: Bitte langsamer, Ich verstehe nicht, Können Sie das wiederholen?",
+              "examples": [
+                {
+                  "de": "Können Sie bitte langsamer sprechen?",
+                  "en": "Can you please speak more slowly?"
+                },
+                {
+                  "de": "Wie sagt man das auf Deutsch?",
+                  "en": "How do you say that in German?"
+                }
+              ]
+            }
+          ],
+          "vocabulary": [
+            {
+              "de": "langsam",
+              "en": "slow",
+              "type": "repair"
+            },
+            {
+              "de": "noch einmal",
+              "en": "again",
+              "type": "repair"
+            },
+            {
+              "de": "bedeuten",
+              "en": "to mean",
+              "type": "verb"
+            },
+            {
+              "de": "helfen",
+              "en": "to help",
+              "type": "verb"
+            },
+            {
+              "de": "das Problem",
+              "en": "problem",
+              "type": "noun"
+            },
+            {
+              "de": "die Lösung",
+              "en": "solution",
+              "type": "noun"
+            }
+          ],
+          "phrases": [
+            {
+              "de": "Können Sie mir helfen?",
+              "en": "Can you help me?",
+              "context": "repair"
+            },
+            {
+              "de": "Was bedeutet das?",
+              "en": "What does that mean?",
+              "context": "repair"
+            },
+            {
+              "de": "Ich lerne noch Deutsch.",
+              "en": "I am still learning German.",
+              "context": "repair"
+            }
+          ],
+          "exercises": [
+            {
+              "type": "scenario",
+              "prompt": "Complete three mini roleplays: cafe order, directions, doctor's office."
+            },
+            {
+              "type": "reflection",
+              "prompt": "List your five weakest A1 cards and review them twice."
+            }
+          ],
+          "quiz": [
+            {
+              "id": "a1-day-16-q1",
+              "prompt": "Which phrase asks someone to speak slower?",
+              "choices": [
+                "Können Sie bitte langsamer sprechen?",
+                "Wie viel kostet das?",
+                "Ich habe Kopfschmerzen.",
+                "Wo ist der Bahnhof?"
+              ],
+              "answer": "Können Sie bitte langsamer sprechen?",
+              "explanation": "Langsamer sprechen means speak more slowly."
+            },
+            {
+              "id": "a1-day-16-q2",
+              "prompt": "What does helfen mean?",
+              "choices": [
+                "to buy",
+                "to help",
+                "to learn",
+                "to live"
+              ],
+              "answer": "to help",
+              "explanation": "Helfen means to help."
+            }
+          ],
+          "checklist": [
+            {
+              "id": "watch",
+              "label": "Review source phrase pages",
+              "minutes": 15
+            },
+            {
+              "id": "notes",
+              "label": "Build scenario scripts",
+              "minutes": 30
+            },
+            {
+              "id": "flashcards",
+              "label": "Clear all due A1 cards",
+              "minutes": 35
+            },
+            {
+              "id": "quiz",
+              "label": "Complete communication quiz",
+              "minutes": 10
+            }
+          ],
+          "reviewPrompt": "Survive a short conversation using repair phrases."
+        },
+        {
+          "id": "a1-day-17",
+          "level": "a1",
+          "day": 17,
+          "chapterId": "a1-ch14",
+          "title": "A1 Exam Simulation",
+          "focus": "Listening, reading, writing, speaking",
+          "durationMinutes": 120,
+          "video": {
+            "source": "A1 transcript and notes",
+            "timestampStart": "exam review",
+            "timestampEnd": "exam review",
+            "watchMinutes": 0
+          },
+          "sourceRefs": [
+            {
+              "file": "A1/Complete-A1-Course-Notes.pdf",
+              "pages": "full A1 review",
+              "note": "Exam-style consolidation"
+            }
+          ],
+          "objectives": [
+            "Simulate core A1 exam tasks.",
+            "Write a short message.",
+            "Speak about yourself and ask questions."
+          ],
+          "grammar": [
+            {
+              "title": "A1 grammar checkpoint",
+              "explanation": "Review articles, present tense, V2, questions, negation, modal verbs, Perfekt chunks, accusative, dative phrases, possessives, and imperatives.",
+              "examples": [
+                {
+                  "de": "Ich möchte morgen einen Termin machen.",
+                  "en": "I would like to make an appointment tomorrow."
+                },
+                {
+                  "de": "Gestern habe ich Deutsch gelernt.",
+                  "en": "Yesterday I learned German."
+                }
+              ]
+            }
+          ],
+          "vocabulary": [
+            {
+              "de": "die Prüfung",
+              "en": "exam",
+              "type": "exam"
+            },
+            {
+              "de": "hören",
+              "en": "to listen",
+              "type": "skill"
+            },
+            {
+              "de": "lesen",
+              "en": "to read",
+              "type": "skill"
+            },
+            {
+              "de": "schreiben",
+              "en": "to write",
+              "type": "skill"
+            },
+            {
+              "de": "sprechen",
+              "en": "to speak",
+              "type": "skill"
+            },
+            {
+              "de": "die Einladung",
+              "en": "invitation",
+              "type": "exam"
+            }
+          ],
+          "phrases": [
+            {
+              "de": "Ich möchte Sie einladen.",
+              "en": "I would like to invite you.",
+              "context": "writing"
+            },
+            {
+              "de": "Vielen Dank für Ihre Nachricht.",
+              "en": "Thank you for your message.",
+              "context": "writing"
+            },
+            {
+              "de": "Ich habe eine Frage an Sie.",
+              "en": "I have a question for you.",
+              "context": "speaking"
+            }
+          ],
+          "exercises": [
+            {
+              "type": "exam",
+              "prompt": "Write a 40-word invitation message with date, time, place, and question."
+            },
+            {
+              "type": "speaking",
+              "prompt": "Give a two-minute self-introduction and ask two follow-up questions."
+            }
+          ],
+          "quiz": [
+            {
+              "id": "a1-day-17-q1",
+              "prompt": "Which phrase belongs in a formal message?",
+              "choices": [
+                "Vielen Dank für Ihre Nachricht.",
+                "Na, was geht?",
+                "Tschüssi",
+                "Ey!"
+              ],
+              "answer": "Vielen Dank für Ihre Nachricht.",
+              "explanation": "This is a polite written phrase."
+            },
+            {
+              "id": "a1-day-17-q2",
+              "prompt": "Which skill is schreiben?",
+              "choices": [
+                "listening",
+                "reading",
+                "writing",
+                "speaking"
+              ],
+              "answer": "writing",
+              "explanation": "Schreiben means to write."
+            }
+          ],
+          "checklist": [
+            {
+              "id": "watch",
+              "label": "Review A1 exam notes",
+              "minutes": 15
+            },
+            {
+              "id": "notes",
+              "label": "Complete writing simulation",
+              "minutes": 35
+            },
+            {
+              "id": "flashcards",
+              "label": "Practice weak cards",
+              "minutes": 30
+            },
+            {
+              "id": "quiz",
+              "label": "Complete exam quiz",
+              "minutes": 15
+            }
+          ],
+          "reviewPrompt": "Score your readiness and choose three repair topics."
+        },
+        {
+          "id": "a1-day-18",
+          "level": "a1",
+          "day": 18,
+          "chapterId": "a1-ch14",
+          "title": "A1 Consolidation and A2 Bridge",
+          "focus": "Make A1 usable before moving on",
+          "durationMinutes": 90,
+          "video": {
+            "source": "A1 transcript",
+            "timestampStart": "00:08:22",
+            "timestampEnd": "00:10:34",
+            "watchMinutes": 3
+          },
+          "sourceRefs": [
+            {
+              "file": "A1/A1 German Transcript for youtube video.pdf",
+              "pages": "4-5",
+              "timestamp": "00:08:22-00:10:34"
+            }
+          ],
+          "objectives": [
+            "Finish A1 timeline.",
+            "Review all due cards.",
+            "Prepare for A2 cases and connector work."
+          ],
+          "grammar": [
+            {
+              "title": "A1 to A2 bridge",
+              "explanation": "A2 builds on A1 by expanding cases, prepositions, connectors, adjective endings, passive, relative clauses, and reflexive verbs.",
+              "examples": [
+                {
+                  "de": "Ich lerne Deutsch, weil ich in Deutschland leben möchte.",
+                  "en": "I am learning German because I want to live in Germany."
+                },
+                {
+                  "de": "Ich helfe meinem Freund.",
+                  "en": "I help my friend."
+                }
+              ]
+            }
+          ],
+          "vocabulary": [
+            {
+              "de": "das Ziel",
+              "en": "goal",
+              "type": "study"
+            },
+            {
+              "de": "der Fortschritt",
+              "en": "progress",
+              "type": "study"
+            },
+            {
+              "de": "die Wiederholung",
+              "en": "review",
+              "type": "study"
+            },
+            {
+              "de": "bereit",
+              "en": "ready",
+              "type": "adjective"
+            },
+            {
+              "de": "weiterlernen",
+              "en": "to keep learning",
+              "type": "verb"
+            },
+            {
+              "de": "bestehen",
+              "en": "to pass",
+              "type": "verb"
+            }
+          ],
+          "phrases": [
+            {
+              "de": "Ich bin bereit für A2.",
+              "en": "I am ready for A2.",
+              "context": "study"
+            },
+            {
+              "de": "Mein Ziel ist flüssiger zu sprechen.",
+              "en": "My goal is to speak more fluently.",
+              "context": "study"
+            },
+            {
+              "de": "Ich wiederhole jeden Tag.",
+              "en": "I review every day.",
+              "context": "study"
+            }
+          ],
+          "exercises": [
+            {
+              "type": "reflection",
+              "prompt": "Write a short A1 progress note in German: what you can do, what is hard, and your A2 goal."
+            },
+            {
+              "type": "planning",
+              "prompt": "Choose a 18-day A2 start date and write it in German."
+            }
+          ],
+          "quiz": [
+            {
+              "id": "a1-day-18-q1",
+              "prompt": "Which A2 topic expands A1 dative introduction?",
+              "choices": [
+                "German cases",
+                "Alphabet",
+                "Greetings only",
+                "Numbers 1-10"
+              ],
+              "answer": "German cases",
+              "explanation": "A2 revisits and deepens nominative, accusative, and dative."
+            },
+            {
+              "id": "a1-day-18-q2",
+              "prompt": "What does bereit mean?",
+              "choices": [
+                "ready",
+                "slow",
+                "wrong",
+                "near"
+              ],
+              "answer": "ready",
+              "explanation": "Bereit means ready."
+            }
+          ],
+          "checklist": [
+            {
+              "id": "watch",
+              "label": "Review transition advice",
+              "minutes": 3
+            },
+            {
+              "id": "notes",
+              "label": "Write A1 reflection",
+              "minutes": 25
+            },
+            {
+              "id": "flashcards",
+              "label": "Clear due A1 flashcards",
+              "minutes": 35
+            },
+            {
+              "id": "quiz",
+              "label": "Complete bridge quiz",
+              "minutes": 10
+            }
+          ],
+          "reviewPrompt": "Start A2 only after all A1 due cards are reviewed."
+        }
+      ]
+    },
+    {
+      "id": "a2",
+      "label": "A2",
+      "title": "A2 Expansion",
+      "targetDays": 18,
+      "recommendedPace": "One structured lesson per day, with scenario and exam simulation days for active recall.",
+      "description": "Extend A1 into real-world A2 grammar and practice: deeper cases, prepositions, connectors, polite requests, apartment ads, job ads, CVs, passive, relative clauses, and reflexive verbs.",
+      "sourceFiles": [
+        "A2/A2 German Transcript for youtube video.pdf",
+        "A2/Complete-A2-Course-Notes.pdf",
+        "A2/A2-Vocab-and-Phrases-Only-Notes.pdf"
+      ],
+      "chapters": [
+        {
+          "id": "a2-ch01",
+          "number": 1,
+          "title": "Cases Recap, Dative Pronouns, Languages",
+          "timestamp": "00:11:50-00:55:00",
+          "summary": "Review nominative, accusative, dative, then add personal pronouns and possessive articles in dative."
+        },
+        {
+          "id": "a2-ch02",
+          "number": 2,
+          "title": "Accusative and Dative Prepositions, Family",
+          "timestamp": "00:55:00-01:45:00",
+          "summary": "Case-governing prepositions and family/festival vocabulary."
+        },
+        {
+          "id": "a2-ch03",
+          "number": 3,
+          "title": "Two-Way Prepositions, Verbs, Travel",
+          "timestamp": "01:45:00-02:40:00",
+          "summary": "Wechselpräpositionen, accusative/dative verbs, indefinite pronouns, travel and train booking."
+        },
+        {
+          "id": "a2-ch04",
+          "number": 4,
+          "title": "Connectors, Hobbies, First Aid",
+          "timestamp": "02:40:00-03:25:00",
+          "summary": "Connectors with different word-order patterns plus hobbies, sports, and first-aid vocabulary."
+        },
+        {
+          "id": "a2-ch05",
+          "number": 5,
+          "title": "More Connectors, Media, Complaints",
+          "timestamp": "03:25:00-04:10:00",
+          "summary": "Concessive and contrast connectors, letters, SMS, media, returns, and complaints."
+        },
+        {
+          "id": "a2-ch06",
+          "number": 6,
+          "title": "Modal Verbs in Präteritum, Restaurant",
+          "timestamp": "04:10:00-05:00:00",
+          "summary": "Modal verbs in past tense, als/wenn/falls connectors, and restaurant ordering."
+        },
+        {
+          "id": "a2-ch07",
+          "number": 7,
+          "title": "Um zu, Damit, Polite Requests, Apartment Ads",
+          "timestamp": "05:00:00-05:55:00",
+          "summary": "Purpose clauses, polite requests, animal/farm vocabulary, and understanding apartment advertisements."
+        },
+        {
+          "id": "a2-ch08",
+          "number": 8,
+          "title": "Adjective Forms, Time Adverbs, City Visit",
+          "timestamp": "05:55:00-06:45:00",
+          "summary": "Comparisons, adjective endings in dative, time adverbs, city planning, and biography writing."
+        },
+        {
+          "id": "a2-ch09",
+          "number": 9,
+          "title": "Werden, Passive, Workplace, CV",
+          "timestamp": "06:45:00-07:45:00",
+          "summary": "Werden and passive forms, workplace vocabulary, job advertisements, and German CV basics."
+        },
+        {
+          "id": "a2-ch10",
+          "number": 10,
+          "title": "Genitive, Car Vocabulary",
+          "timestamp": "07:45:00-08:25:00",
+          "summary": "Genitive case and car/car-part vocabulary."
+        },
+        {
+          "id": "a2-ch11",
+          "number": 11,
+          "title": "Relative Clauses, Films, Products",
+          "timestamp": "08:25:00-09:20:00",
+          "summary": "Relative pronouns and clauses, films and series, products and inventions."
+        },
+        {
+          "id": "a2-ch12",
+          "number": 12,
+          "title": "Reflexive Verbs, Emotions",
+          "timestamp": "09:20:00-10:10:00",
+          "summary": "Reflexive verbs and pronouns, emotions, feelings, and personal state descriptions."
+        }
+      ],
+      "days": [
+        {
+          "id": "a2-day-01",
+          "level": "a2",
+          "day": 1,
+          "chapterId": "a2-ch01",
+          "title": "Cases Recap and Dative Pronouns",
+          "focus": "Rebuild A1 cases for A2",
+          "durationMinutes": 130,
+          "video": {
+            "source": "A2 transcript",
+            "timestampStart": "00:11:50",
+            "timestampEnd": "00:55:00",
+            "watchMinutes": 43
+          },
+          "sourceRefs": [
+            {
+              "file": "A2/A2 German Transcript for youtube video.pdf",
+              "pages": "5-20",
+              "timestamp": "00:11:50-00:55:00"
+            },
+            {
+              "file": "A2/A2-Vocab-and-Phrases-Only-Notes.pdf",
+              "pages": "3-20",
+              "note": "Languages and learning vocabulary"
+            }
+          ],
+          "objectives": [
+            "Review nominative, accusative, and dative functions.",
+            "Use dative pronouns after helfen and danken.",
+            "Talk about language learning."
+          ],
+          "grammar": [
+            {
+              "title": "Dative personal pronouns",
+              "explanation": "Dative pronouns answer to whom or for whom. Common forms: mir, dir, ihm, ihr, uns, euch, ihnen, Ihnen.",
+              "examples": [
+                {
+                  "de": "Kannst du mir helfen?",
+                  "en": "Can you help me?"
+                },
+                {
+                  "de": "Ich danke Ihnen.",
+                  "en": "I thank you."
+                }
+              ]
+            }
+          ],
+          "vocabulary": [
+            {
+              "de": "mir",
+              "en": "to me",
+              "type": "dative pronoun"
+            },
+            {
+              "de": "dir",
+              "en": "to you informal",
+              "type": "dative pronoun"
+            },
+            {
+              "de": "Ihnen",
+              "en": "to you formal",
+              "type": "dative pronoun"
+            },
+            {
+              "de": "die Sprache",
+              "en": "language",
+              "type": "learning"
+            },
+            {
+              "de": "die Muttersprache",
+              "en": "mother tongue",
+              "type": "learning"
+            },
+            {
+              "de": "die Fremdsprache",
+              "en": "foreign language",
+              "type": "learning"
+            },
+            {
+              "de": "fließend",
+              "en": "fluent",
+              "type": "adjective"
+            },
+            {
+              "de": "die Aussprache",
+              "en": "pronunciation",
+              "type": "learning"
+            }
+          ],
+          "phrases": [
+            {
+              "de": "Deutsch ist meine Fremdsprache.",
+              "en": "German is my foreign language.",
+              "context": "learning"
+            },
+            {
+              "de": "Meine Muttersprache ist Hindi.",
+              "en": "My mother tongue is Hindi.",
+              "context": "learning"
+            },
+            {
+              "de": "Können Sie mir bitte helfen?",
+              "en": "Can you please help me?",
+              "context": "dative"
+            }
+          ],
+          "exercises": [
+            {
+              "type": "case review",
+              "prompt": "Identify nominative, accusative, and dative in five example sentences."
+            },
+            {
+              "type": "speaking",
+              "prompt": "Explain your language skills using Muttersprache, Fremdsprache, and fließend."
+            }
+          ],
+          "quiz": [
+            {
+              "id": "a2-day-01-q1",
+              "prompt": "Which pronoun is dative for formal you?",
+              "choices": [
+                "Sie",
+                "Ihnen",
+                "euch",
+                "dir"
+              ],
+              "answer": "Ihnen",
+              "explanation": "Ihnen is the formal dative pronoun."
+            },
+            {
+              "id": "a2-day-01-q2",
+              "prompt": "What does die Aussprache mean?",
+              "choices": [
+                "grammar",
+                "vocabulary",
+                "pronunciation",
+                "dialect"
+              ],
+              "answer": "pronunciation",
+              "explanation": "Aussprache means pronunciation."
+            }
+          ],
+          "checklist": [
+            {
+              "id": "watch",
+              "label": "Watch cases recap",
+              "minutes": 43
+            },
+            {
+              "id": "notes",
+              "label": "Review dative pronoun table",
+              "minutes": 30
+            },
+            {
+              "id": "flashcards",
+              "label": "Practice language cards",
+              "minutes": 20
+            },
+            {
+              "id": "quiz",
+              "label": "Complete cases quiz",
+              "minutes": 10
+            }
+          ],
+          "reviewPrompt": "Say what languages you speak and who helps you learn."
+        },
+        {
+          "id": "a2-day-02",
+          "level": "a2",
+          "day": 2,
+          "chapterId": "a2-ch02",
+          "title": "Accusative and Dative Prepositions",
+          "focus": "Prepositions that control case",
+          "durationMinutes": 130,
+          "video": {
+            "source": "A2 transcript",
+            "timestampStart": "00:55:00",
+            "timestampEnd": "01:45:00",
+            "watchMinutes": 50
+          },
+          "sourceRefs": [
+            {
+              "file": "A2/A2 German Transcript for youtube video.pdf",
+              "pages": "20-41",
+              "timestamp": "00:55:00-01:45:00"
+            }
+          ],
+          "objectives": [
+            "Memorize high-frequency accusative and dative prepositions.",
+            "Use family and festival vocabulary.",
+            "Explain who is doing something for whom."
+          ],
+          "grammar": [
+            {
+              "title": "Fixed-case prepositions",
+              "explanation": "Some prepositions always take accusative: durch, für, gegen, ohne, um. Others always take dative: aus, bei, mit, nach, seit, von, zu.",
+              "examples": [
+                {
+                  "de": "Das Geschenk ist für meinen Bruder.",
+                  "en": "The gift is for my brother."
+                },
+                {
+                  "de": "Ich feiere mit meiner Familie.",
+                  "en": "I celebrate with my family."
+                }
+              ]
+            }
+          ],
+          "vocabulary": [
+            {
+              "de": "für",
+              "en": "for",
+              "type": "accusative preposition"
+            },
+            {
+              "de": "ohne",
+              "en": "without",
+              "type": "accusative preposition"
+            },
+            {
+              "de": "mit",
+              "en": "with",
+              "type": "dative preposition"
+            },
+            {
+              "de": "bei",
+              "en": "at / near / with",
+              "type": "dative preposition"
+            },
+            {
+              "de": "die Familie",
+              "en": "family",
+              "type": "family"
+            },
+            {
+              "de": "der Bruder",
+              "en": "brother",
+              "type": "family"
+            },
+            {
+              "de": "die Schwester",
+              "en": "sister",
+              "type": "family"
+            },
+            {
+              "de": "das Fest",
+              "en": "festival / celebration",
+              "type": "event"
+            }
+          ],
+          "phrases": [
+            {
+              "de": "Ich komme ohne meinen Bruder.",
+              "en": "I am coming without my brother.",
+              "context": "accusative"
+            },
+            {
+              "de": "Wir feiern mit unserer Familie.",
+              "en": "We celebrate with our family.",
+              "context": "dative"
+            },
+            {
+              "de": "Das Geschenk ist für meine Schwester.",
+              "en": "The gift is for my sister.",
+              "context": "family"
+            }
+          ],
+          "exercises": [
+            {
+              "type": "case drill",
+              "prompt": "Write six prepositional phrases: three accusative and three dative."
+            },
+            {
+              "type": "family",
+              "prompt": "Describe a family celebration with at least four prepositions."
+            }
+          ],
+          "quiz": [
+            {
+              "id": "a2-day-02-q1",
+              "prompt": "Which preposition always takes accusative?",
+              "choices": [
+                "mit",
+                "bei",
+                "für",
+                "nach"
+              ],
+              "answer": "für",
+              "explanation": "Für always takes accusative."
+            },
+            {
+              "id": "a2-day-02-q2",
+              "prompt": "Which preposition always takes dative?",
+              "choices": [
+                "ohne",
+                "gegen",
+                "um",
+                "mit"
+              ],
+              "answer": "mit",
+              "explanation": "Mit always takes dative."
+            }
+          ],
+          "checklist": [
+            {
+              "id": "watch",
+              "label": "Watch preposition segment",
+              "minutes": 50
+            },
+            {
+              "id": "notes",
+              "label": "Review fixed-case prepositions",
+              "minutes": 30
+            },
+            {
+              "id": "flashcards",
+              "label": "Practice preposition cards",
+              "minutes": 20
+            },
+            {
+              "id": "quiz",
+              "label": "Complete preposition quiz",
+              "minutes": 10
+            }
+          ],
+          "reviewPrompt": "Explain the difference between für meinen Bruder and mit meinem Bruder."
+        },
+        {
+          "id": "a2-day-03",
+          "level": "a2",
+          "day": 3,
+          "chapterId": "a2-ch03",
+          "title": "Two-Way Prepositions and Travel",
+          "focus": "Where versus where to",
+          "durationMinutes": 140,
+          "video": {
+            "source": "A2 transcript",
+            "timestampStart": "01:45:00",
+            "timestampEnd": "02:40:00",
+            "watchMinutes": 55
+          },
+          "sourceRefs": [
+            {
+              "file": "A2/A2 German Transcript for youtube video.pdf",
+              "pages": "41-65",
+              "timestamp": "01:45:00-02:40:00"
+            },
+            {
+              "file": "A2/List-of-Verbs-with-Akkusativ.pdf",
+              "pages": "sample",
+              "note": "Akkusativ verbs"
+            },
+            {
+              "file": "A2/List-of-Verbs-with-Dativ.pdf",
+              "pages": "sample",
+              "note": "Dativ verbs"
+            }
+          ],
+          "objectives": [
+            "Use two-way prepositions with accusative for direction and dative for location.",
+            "Recognize accusative and dative verbs.",
+            "Book a train ticket."
+          ],
+          "grammar": [
+            {
+              "title": "Wechselpräpositionen",
+              "explanation": "Two-way prepositions use accusative for motion toward a destination and dative for fixed location.",
+              "examples": [
+                {
+                  "de": "Ich gehe in den Bahnhof.",
+                  "en": "I go into the train station."
+                },
+                {
+                  "de": "Ich bin in dem Bahnhof.",
+                  "en": "I am in the train station."
+                }
+              ]
+            }
+          ],
+          "vocabulary": [
+            {
+              "de": "in",
+              "en": "in / into",
+              "type": "two-way preposition"
+            },
+            {
+              "de": "auf",
+              "en": "on / onto",
+              "type": "two-way preposition"
+            },
+            {
+              "de": "unter",
+              "en": "under",
+              "type": "two-way preposition"
+            },
+            {
+              "de": "zwischen",
+              "en": "between",
+              "type": "two-way preposition"
+            },
+            {
+              "de": "die Reise",
+              "en": "trip",
+              "type": "travel"
+            },
+            {
+              "de": "die Fahrkarte",
+              "en": "ticket",
+              "type": "travel"
+            },
+            {
+              "de": "der Zug",
+              "en": "train",
+              "type": "travel"
+            },
+            {
+              "de": "umsteigen",
+              "en": "to change trains",
+              "type": "travel"
+            }
+          ],
+          "phrases": [
+            {
+              "de": "Ich möchte eine Fahrkarte nach München.",
+              "en": "I would like a ticket to Munich.",
+              "context": "travel"
+            },
+            {
+              "de": "Muss ich umsteigen?",
+              "en": "Do I have to change trains?",
+              "context": "travel"
+            },
+            {
+              "de": "Der Koffer steht neben dem Tisch.",
+              "en": "The suitcase is next to the table.",
+              "context": "location"
+            }
+          ],
+          "exercises": [
+            {
+              "type": "grammar",
+              "prompt": "Write five location sentences and five movement sentences using in, auf, neben, and zwischen."
+            },
+            {
+              "type": "dialogue",
+              "prompt": "Book a train ticket and ask about changing trains."
+            }
+          ],
+          "quiz": [
+            {
+              "id": "a2-day-03-q1",
+              "prompt": "Which case answers where to with a two-way preposition?",
+              "choices": [
+                "nominative",
+                "accusative",
+                "dative",
+                "genitive"
+              ],
+              "answer": "accusative",
+              "explanation": "Direction toward a destination uses accusative."
+            },
+            {
+              "id": "a2-day-03-q2",
+              "prompt": "What does umsteigen mean?",
+              "choices": [
+                "to arrive",
+                "to change trains",
+                "to buy",
+                "to sleep"
+              ],
+              "answer": "to change trains",
+              "explanation": "Umsteigen is to transfer or change trains."
+            }
+          ],
+          "checklist": [
+            {
+              "id": "watch",
+              "label": "Watch two-way prepositions",
+              "minutes": 55
+            },
+            {
+              "id": "notes",
+              "label": "Review travel vocabulary",
+              "minutes": 30
+            },
+            {
+              "id": "flashcards",
+              "label": "Practice travel cards",
+              "minutes": 20
+            },
+            {
+              "id": "quiz",
+              "label": "Complete travel quiz",
+              "minutes": 10
+            }
+          ],
+          "reviewPrompt": "Explain location versus direction with in."
+        },
+        {
+          "id": "a2-day-04",
+          "level": "a2",
+          "day": 4,
+          "chapterId": "a2-ch04",
+          "title": "Connectors, Hobbies, First Aid",
+          "focus": "Combining ideas",
+          "durationMinutes": 130,
+          "video": {
+            "source": "A2 transcript",
+            "timestampStart": "02:40:00",
+            "timestampEnd": "03:25:00",
+            "watchMinutes": 45
+          },
+          "sourceRefs": [
+            {
+              "file": "A2/A2 German Transcript for youtube video.pdf",
+              "pages": "65-84",
+              "timestamp": "02:40:00-03:25:00"
+            }
+          ],
+          "objectives": [
+            "Use connectors with correct word order.",
+            "Talk about hobbies and sports.",
+            "Use first-aid vocabulary."
+          ],
+          "grammar": [
+            {
+              "title": "Connector word order",
+              "explanation": "Coordinating connectors like und and denn keep normal word order. Subordinating connectors like weil and dass send the conjugated verb to the end.",
+              "examples": [
+                {
+                  "de": "Ich spiele Fußball, weil es Spaß macht.",
+                  "en": "I play football because it is fun."
+                },
+                {
+                  "de": "Ich jogge und ich schwimme.",
+                  "en": "I jog and I swim."
+                }
+              ]
+            }
+          ],
+          "vocabulary": [
+            {
+              "de": "weil",
+              "en": "because",
+              "type": "connector"
+            },
+            {
+              "de": "dass",
+              "en": "that",
+              "type": "connector"
+            },
+            {
+              "de": "denn",
+              "en": "because / for",
+              "type": "connector"
+            },
+            {
+              "de": "das Hobby",
+              "en": "hobby",
+              "type": "leisure"
+            },
+            {
+              "de": "der Sport",
+              "en": "sport",
+              "type": "leisure"
+            },
+            {
+              "de": "wandern",
+              "en": "to hike",
+              "type": "verb"
+            },
+            {
+              "de": "der Verband",
+              "en": "bandage",
+              "type": "first aid"
+            },
+            {
+              "de": "die Hilfe",
+              "en": "help",
+              "type": "first aid"
+            }
+          ],
+          "phrases": [
+            {
+              "de": "Ich glaube, dass Sport wichtig ist.",
+              "en": "I believe that sport is important.",
+              "context": "opinion"
+            },
+            {
+              "de": "Ich wandere gern, weil es gesund ist.",
+              "en": "I like hiking because it is healthy.",
+              "context": "hobby"
+            },
+            {
+              "de": "Ich brauche Hilfe.",
+              "en": "I need help.",
+              "context": "first aid"
+            }
+          ],
+          "exercises": [
+            {
+              "type": "writing",
+              "prompt": "Write five hobby sentences with weil or dass."
+            },
+            {
+              "type": "scenario",
+              "prompt": "Create a first-aid mini dialogue asking for help."
+            }
+          ],
+          "quiz": [
+            {
+              "id": "a2-day-04-q1",
+              "prompt": "What happens to the conjugated verb after weil?",
+              "choices": [
+                "It stays second",
+                "It goes to the end",
+                "It disappears",
+                "It becomes infinitive"
+              ],
+              "answer": "It goes to the end",
+              "explanation": "Weil is subordinating and pushes the verb to the end."
+            },
+            {
+              "id": "a2-day-04-q2",
+              "prompt": "What does wandern mean?",
+              "choices": [
+                "to hike",
+                "to swim",
+                "to read",
+                "to complain"
+              ],
+              "answer": "to hike",
+              "explanation": "Wandern means to hike."
+            }
+          ],
+          "checklist": [
+            {
+              "id": "watch",
+              "label": "Watch connectors segment",
+              "minutes": 45
+            },
+            {
+              "id": "notes",
+              "label": "Review connector examples",
+              "minutes": 30
+            },
+            {
+              "id": "flashcards",
+              "label": "Practice connector cards",
+              "minutes": 20
+            },
+            {
+              "id": "quiz",
+              "label": "Complete connector quiz",
+              "minutes": 10
+            }
+          ],
+          "reviewPrompt": "Talk about your hobbies using weil."
+        },
+        {
+          "id": "a2-day-05",
+          "level": "a2",
+          "day": 5,
+          "chapterId": "a2-ch05",
+          "title": "Letters, Media, Complaints",
+          "focus": "Contrast and practical writing",
+          "durationMinutes": 130,
+          "video": {
+            "source": "A2 transcript",
+            "timestampStart": "03:25:00",
+            "timestampEnd": "04:10:00",
+            "watchMinutes": 45
+          },
+          "sourceRefs": [
+            {
+              "file": "A2/A2 German Transcript for youtube video.pdf",
+              "pages": "84-103",
+              "timestamp": "03:25:00-04:10:00"
+            }
+          ],
+          "objectives": [
+            "Use contrast connectors like obwohl and trotzdem.",
+            "Write short letters and SMS messages.",
+            "Complain or return an item politely."
+          ],
+          "grammar": [
+            {
+              "title": "Obwohl and trotzdem",
+              "explanation": "Obwohl sends the verb to the end inside the subordinate clause. Trotzdem starts a main clause and the conjugated verb follows directly after it.",
+              "examples": [
+                {
+                  "de": "Obwohl das Handy neu ist, funktioniert es nicht.",
+                  "en": "Although the phone is new, it does not work."
+                },
+                {
+                  "de": "Das Handy ist neu. Trotzdem funktioniert es nicht.",
+                  "en": "The phone is new. Nevertheless, it does not work."
+                }
+              ]
+            }
+          ],
+          "vocabulary": [
+            {
+              "de": "obwohl",
+              "en": "although",
+              "type": "connector"
+            },
+            {
+              "de": "trotzdem",
+              "en": "nevertheless",
+              "type": "connector"
+            },
+            {
+              "de": "die Nachricht",
+              "en": "message",
+              "type": "media"
+            },
+            {
+              "de": "der Brief",
+              "en": "letter",
+              "type": "writing"
+            },
+            {
+              "de": "die Beschwerde",
+              "en": "complaint",
+              "type": "service"
+            },
+            {
+              "de": "zurückgeben",
+              "en": "to return",
+              "type": "verb"
+            },
+            {
+              "de": "kaputt",
+              "en": "broken",
+              "type": "adjective"
+            },
+            {
+              "de": "funktionieren",
+              "en": "to function / work",
+              "type": "verb"
+            }
+          ],
+          "phrases": [
+            {
+              "de": "Ich möchte das Produkt zurückgeben.",
+              "en": "I would like to return the product.",
+              "context": "complaint"
+            },
+            {
+              "de": "Leider funktioniert es nicht.",
+              "en": "Unfortunately it does not work.",
+              "context": "complaint"
+            },
+            {
+              "de": "Können Sie mir eine Lösung anbieten?",
+              "en": "Can you offer me a solution?",
+              "context": "service"
+            }
+          ],
+          "exercises": [
+            {
+              "type": "writing",
+              "prompt": "Write a short complaint message about a broken product."
+            },
+            {
+              "type": "grammar",
+              "prompt": "Rewrite three obwohl sentences as trotzdem sentences."
+            }
+          ],
+          "quiz": [
+            {
+              "id": "a2-day-05-q1",
+              "prompt": "Which connector sends the verb to the end?",
+              "choices": [
+                "trotzdem",
+                "obwohl",
+                "und",
+                "aber"
+              ],
+              "answer": "obwohl",
+              "explanation": "Obwohl is subordinating."
+            },
+            {
+              "id": "a2-day-05-q2",
+              "prompt": "What does zurückgeben mean?",
+              "choices": [
+                "to return",
+                "to buy",
+                "to read",
+                "to order"
+              ],
+              "answer": "to return",
+              "explanation": "Zurückgeben means to give back or return."
+            }
+          ],
+          "checklist": [
+            {
+              "id": "watch",
+              "label": "Watch letters and complaints",
+              "minutes": 45
+            },
+            {
+              "id": "notes",
+              "label": "Review contrast connectors",
+              "minutes": 30
+            },
+            {
+              "id": "flashcards",
+              "label": "Practice complaint cards",
+              "minutes": 20
+            },
+            {
+              "id": "quiz",
+              "label": "Complete complaint quiz",
+              "minutes": 10
+            }
+          ],
+          "reviewPrompt": "Complain politely about a broken item."
+        },
+        {
+          "id": "a2-day-06",
+          "level": "a2",
+          "day": 6,
+          "chapterId": "a2-ch05",
+          "title": "A2 Connector Review",
+          "focus": "Word-order automation",
+          "durationMinutes": 95,
+          "video": {
+            "source": "A2 notes",
+            "timestampStart": "review",
+            "timestampEnd": "review",
+            "watchMinutes": 0
+          },
+          "sourceRefs": [
+            {
+              "file": "A2/Complete-A2-Course-Notes.pdf",
+              "pages": "chapters 4-5 connector review",
+              "note": "Review day"
+            }
+          ],
+          "objectives": [
+            "Separate coordinating, subordinating, and adverbial connectors.",
+            "Use connectors without losing verb position.",
+            "Review due flashcards."
+          ],
+          "grammar": [
+            {
+              "title": "Connector buckets",
+              "explanation": "Und, aber, oder, denn keep normal order. Weil, dass, obwohl send the verb to the end. Deshalb, trotzdem, dann are adverbs and trigger inversion in the next clause.",
+              "examples": [
+                {
+                  "de": "Ich bin krank, deshalb bleibe ich zu Hause.",
+                  "en": "I am sick, therefore I am staying home."
+                },
+                {
+                  "de": "Ich bleibe zu Hause, weil ich krank bin.",
+                  "en": "I am staying home because I am sick."
+                }
+              ]
+            }
+          ],
+          "vocabulary": [
+            {
+              "de": "deshalb",
+              "en": "therefore",
+              "type": "connector"
+            },
+            {
+              "de": "dann",
+              "en": "then",
+              "type": "connector"
+            },
+            {
+              "de": "außerdem",
+              "en": "besides / furthermore",
+              "type": "connector"
+            },
+            {
+              "de": "aber",
+              "en": "but",
+              "type": "connector"
+            },
+            {
+              "de": "oder",
+              "en": "or",
+              "type": "connector"
+            },
+            {
+              "de": "denn",
+              "en": "because",
+              "type": "connector"
+            }
+          ],
+          "phrases": [
+            {
+              "de": "Ich lerne viel, deshalb mache ich Fortschritte.",
+              "en": "I study a lot, therefore I make progress.",
+              "context": "connector"
+            },
+            {
+              "de": "Ich bin müde, aber ich lerne weiter.",
+              "en": "I am tired, but I keep studying.",
+              "context": "connector"
+            },
+            {
+              "de": "Ich wiederhole die Karten, dann mache ich den Test.",
+              "en": "I review the cards, then I take the test.",
+              "context": "study"
+            }
+          ],
+          "exercises": [
+            {
+              "type": "sorting",
+              "prompt": "Sort ten connectors into: normal order, verb-end, inversion."
+            },
+            {
+              "type": "writing",
+              "prompt": "Write six connected sentences about your learning routine."
+            }
+          ],
+          "quiz": [
+            {
+              "id": "a2-day-06-q1",
+              "prompt": "Which connector triggers inversion?",
+              "choices": [
+                "weil",
+                "dass",
+                "deshalb",
+                "und"
+              ],
+              "answer": "deshalb",
+              "explanation": "Deshalb acts like an adverb in position one, so the verb follows."
+            },
+            {
+              "id": "a2-day-06-q2",
+              "prompt": "Which connector keeps normal word order?",
+              "choices": [
+                "weil",
+                "obwohl",
+                "aber",
+                "dass"
+              ],
+              "answer": "aber",
+              "explanation": "Aber is coordinating."
+            }
+          ],
+          "checklist": [
+            {
+              "id": "watch",
+              "label": "Skim connector notes",
+              "minutes": 15
+            },
+            {
+              "id": "notes",
+              "label": "Build connector buckets",
+              "minutes": 25
+            },
+            {
+              "id": "flashcards",
+              "label": "Clear due connector cards",
+              "minutes": 30
+            },
+            {
+              "id": "quiz",
+              "label": "Complete review quiz",
+              "minutes": 10
+            }
+          ],
+          "reviewPrompt": "Explain why deshalb changes word order."
+        },
+        {
+          "id": "a2-day-07",
+          "level": "a2",
+          "day": 7,
+          "chapterId": "a2-ch06",
+          "title": "Modal Verbs in Past and Restaurant",
+          "focus": "Polite eating-out situations",
+          "durationMinutes": 130,
+          "video": {
+            "source": "A2 transcript",
+            "timestampStart": "04:10:00",
+            "timestampEnd": "05:00:00",
+            "watchMinutes": 50
+          },
+          "sourceRefs": [
+            {
+              "file": "A2/A2 German Transcript for youtube video.pdf",
+              "pages": "103-124",
+              "timestamp": "04:10:00-05:00:00"
+            }
+          ],
+          "objectives": [
+            "Use konnte, musste, wollte, durfte.",
+            "Distinguish als and wenn in past-time contexts.",
+            "Order and resolve problems in a restaurant."
+          ],
+          "grammar": [
+            {
+              "title": "Modal verbs in Präteritum",
+              "explanation": "Modal verbs are commonly used in simple past: ich konnte, musste, wollte, durfte, sollte. The second verb remains infinitive at the end.",
+              "examples": [
+                {
+                  "de": "Ich musste lange warten.",
+                  "en": "I had to wait a long time."
+                },
+                {
+                  "de": "Als ich klein war, wollte ich Koch werden.",
+                  "en": "When I was little, I wanted to become a cook."
+                }
+              ]
+            }
+          ],
+          "vocabulary": [
+            {
+              "de": "ich konnte",
+              "en": "I could",
+              "type": "past modal"
+            },
+            {
+              "de": "ich musste",
+              "en": "I had to",
+              "type": "past modal"
+            },
+            {
+              "de": "ich wollte",
+              "en": "I wanted to",
+              "type": "past modal"
+            },
+            {
+              "de": "als",
+              "en": "when (single past event)",
+              "type": "connector"
+            },
+            {
+              "de": "die Speisekarte",
+              "en": "menu",
+              "type": "restaurant"
+            },
+            {
+              "de": "bestellen",
+              "en": "to order",
+              "type": "restaurant"
+            },
+            {
+              "de": "die Rechnung",
+              "en": "bill",
+              "type": "restaurant"
+            },
+            {
+              "de": "reservieren",
+              "en": "to reserve",
+              "type": "restaurant"
+            }
+          ],
+          "phrases": [
+            {
+              "de": "Ich hätte gern die Speisekarte.",
+              "en": "I would like the menu.",
+              "context": "restaurant"
+            },
+            {
+              "de": "Wir möchten einen Tisch reservieren.",
+              "en": "We would like to reserve a table.",
+              "context": "restaurant"
+            },
+            {
+              "de": "Gestern musste ich lange warten.",
+              "en": "Yesterday I had to wait a long time.",
+              "context": "past modal"
+            }
+          ],
+          "exercises": [
+            {
+              "type": "roleplay",
+              "prompt": "Reserve a table, order food, ask for the bill, and mention a problem politely."
+            },
+            {
+              "type": "grammar",
+              "prompt": "Write five past modal sentences using musste, konnte, and wollte."
+            }
+          ],
+          "quiz": [
+            {
+              "id": "a2-day-07-q1",
+              "prompt": "What does ich musste mean?",
+              "choices": [
+                "I could",
+                "I had to",
+                "I wanted",
+                "I was allowed"
+              ],
+              "answer": "I had to",
+              "explanation": "Musste is the past form of müssen."
+            },
+            {
+              "id": "a2-day-07-q2",
+              "prompt": "Which word is menu?",
+              "choices": [
+                "die Speisekarte",
+                "die Rechnung",
+                "der Tisch",
+                "das Glas"
+              ],
+              "answer": "die Speisekarte",
+              "explanation": "Die Speisekarte is the menu."
+            }
+          ],
+          "checklist": [
+            {
+              "id": "watch",
+              "label": "Watch modal past and restaurant",
+              "minutes": 50
+            },
+            {
+              "id": "notes",
+              "label": "Review past modal table",
+              "minutes": 30
+            },
+            {
+              "id": "flashcards",
+              "label": "Practice restaurant cards",
+              "minutes": 20
+            },
+            {
+              "id": "quiz",
+              "label": "Complete restaurant quiz",
+              "minutes": 10
+            }
+          ],
+          "reviewPrompt": "Order dinner in German from greeting to payment."
+        },
+        {
+          "id": "a2-day-08",
+          "level": "a2",
+          "day": 8,
+          "chapterId": "a2-ch07",
+          "title": "Purpose Clauses and Apartment Ads",
+          "focus": "Why you do something",
+          "durationMinutes": 140,
+          "video": {
+            "source": "A2 transcript",
+            "timestampStart": "05:00:00",
+            "timestampEnd": "05:55:00",
+            "watchMinutes": 55
+          },
+          "sourceRefs": [
+            {
+              "file": "A2/A2 German Transcript for youtube video.pdf",
+              "pages": "124-149",
+              "timestamp": "05:00:00-05:55:00"
+            }
+          ],
+          "objectives": [
+            "Use um ... zu and damit for purpose.",
+            "Make polite requests.",
+            "Understand key terms in apartment ads."
+          ],
+          "grammar": [
+            {
+              "title": "Um ... zu and damit",
+              "explanation": "Use um ... zu when the subject is the same in both clauses. Use damit when the subjects differ or when you need a full subordinate clause.",
+              "examples": [
+                {
+                  "de": "Ich lerne Deutsch, um in Deutschland zu arbeiten.",
+                  "en": "I learn German in order to work in Germany."
+                },
+                {
+                  "de": "Ich helfe dir, damit du die Wohnung findest.",
+                  "en": "I help you so that you find the apartment."
+                }
+              ]
+            }
+          ],
+          "vocabulary": [
+            {
+              "de": "um ... zu",
+              "en": "in order to",
+              "type": "purpose"
+            },
+            {
+              "de": "damit",
+              "en": "so that",
+              "type": "purpose"
+            },
+            {
+              "de": "die Anzeige",
+              "en": "advertisement",
+              "type": "housing"
+            },
+            {
+              "de": "die Kaltmiete",
+              "en": "rent excluding utilities",
+              "type": "housing"
+            },
+            {
+              "de": "die Nebenkosten",
+              "en": "additional costs / utilities",
+              "type": "housing"
+            },
+            {
+              "de": "die Kaution",
+              "en": "deposit",
+              "type": "housing"
+            },
+            {
+              "de": "möbliert",
+              "en": "furnished",
+              "type": "housing"
+            },
+            {
+              "de": "die Besichtigung",
+              "en": "viewing",
+              "type": "housing"
+            }
+          ],
+          "phrases": [
+            {
+              "de": "Ich suche eine Wohnung, um näher an der Arbeit zu wohnen.",
+              "en": "I am looking for an apartment in order to live closer to work.",
+              "context": "purpose"
+            },
+            {
+              "de": "Könnten Sie mir bitte die Anzeige schicken?",
+              "en": "Could you please send me the ad?",
+              "context": "polite"
+            },
+            {
+              "de": "Wann ist die Besichtigung?",
+              "en": "When is the viewing?",
+              "context": "housing"
+            }
+          ],
+          "exercises": [
+            {
+              "type": "housing",
+              "prompt": "Read a sample apartment ad and identify rent, utilities, deposit, and viewing time."
+            },
+            {
+              "type": "grammar",
+              "prompt": "Write five purpose sentences with um ... zu or damit."
+            }
+          ],
+          "quiz": [
+            {
+              "id": "a2-day-08-q1",
+              "prompt": "When do you use um ... zu?",
+              "choices": [
+                "same subject purpose",
+                "past tense only",
+                "plural nouns only",
+                "formal letters only"
+              ],
+              "answer": "same subject purpose",
+              "explanation": "Um ... zu works when the subject of both ideas is the same."
+            },
+            {
+              "id": "a2-day-08-q2",
+              "prompt": "What is die Kaution?",
+              "choices": [
+                "deposit",
+                "kitchen",
+                "viewing",
+                "lease"
+              ],
+              "answer": "deposit",
+              "explanation": "Die Kaution is the security deposit."
+            }
+          ],
+          "checklist": [
+            {
+              "id": "watch",
+              "label": "Watch purpose and apartment segment",
+              "minutes": 55
+            },
+            {
+              "id": "notes",
+              "label": "Review apartment ad terms",
+              "minutes": 30
+            },
+            {
+              "id": "flashcards",
+              "label": "Practice housing cards",
+              "minutes": 20
+            },
+            {
+              "id": "quiz",
+              "label": "Complete housing quiz",
+              "minutes": 10
+            }
+          ],
+          "reviewPrompt": "Ask for an apartment viewing politely."
+        },
+        {
+          "id": "a2-day-09",
+          "level": "a2",
+          "day": 9,
+          "chapterId": "a2-ch08",
+          "title": "Adjective Forms and City Visits",
+          "focus": "Richer descriptions",
+          "durationMinutes": 130,
+          "video": {
+            "source": "A2 transcript",
+            "timestampStart": "05:55:00",
+            "timestampEnd": "06:45:00",
+            "watchMinutes": 50
+          },
+          "sourceRefs": [
+            {
+              "file": "A2/A2 German Transcript for youtube video.pdf",
+              "pages": "149-171",
+              "timestamp": "05:55:00-06:45:00"
+            }
+          ],
+          "objectives": [
+            "Use comparative and superlative adjectives.",
+            "Recognize dative adjective endings.",
+            "Plan a city visit and write a short biography."
+          ],
+          "grammar": [
+            {
+              "title": "Comparative and superlative",
+              "explanation": "Comparatives often add -er. Superlatives use am ... -sten or adjective endings before nouns.",
+              "examples": [
+                {
+                  "de": "Berlin ist größer als Bonn.",
+                  "en": "Berlin is bigger than Bonn."
+                },
+                {
+                  "de": "Das ist am interessantesten.",
+                  "en": "That is the most interesting."
+                }
+              ]
+            }
+          ],
+          "vocabulary": [
+            {
+              "de": "größer",
+              "en": "bigger",
+              "type": "comparative"
+            },
+            {
+              "de": "besser",
+              "en": "better",
+              "type": "comparative"
+            },
+            {
+              "de": "am schönsten",
+              "en": "the most beautiful",
+              "type": "superlative"
+            },
+            {
+              "de": "früher",
+              "en": "earlier / formerly",
+              "type": "time adverb"
+            },
+            {
+              "de": "später",
+              "en": "later",
+              "type": "time adverb"
+            },
+            {
+              "de": "die Sehenswürdigkeit",
+              "en": "sight / attraction",
+              "type": "city"
+            },
+            {
+              "de": "besichtigen",
+              "en": "to visit / view",
+              "type": "city"
+            },
+            {
+              "de": "die Biografie",
+              "en": "biography",
+              "type": "writing"
+            }
+          ],
+          "phrases": [
+            {
+              "de": "Welche Sehenswürdigkeiten gibt es hier?",
+              "en": "What sights are there here?",
+              "context": "city"
+            },
+            {
+              "de": "Morgen besichtigen wir das Museum.",
+              "en": "Tomorrow we will visit the museum.",
+              "context": "city"
+            },
+            {
+              "de": "Diese Stadt ist schöner als meine Heimatstadt.",
+              "en": "This city is more beautiful than my hometown.",
+              "context": "comparison"
+            }
+          ],
+          "exercises": [
+            {
+              "type": "planning",
+              "prompt": "Plan a one-day city visit with morning, afternoon, and evening activities."
+            },
+            {
+              "type": "comparison",
+              "prompt": "Compare two cities with five comparative sentences."
+            }
+          ],
+          "quiz": [
+            {
+              "id": "a2-day-09-q1",
+              "prompt": "What does Sehenswürdigkeit mean?",
+              "choices": [
+                "sight / attraction",
+                "ticket",
+                "rent",
+                "complaint"
+              ],
+              "answer": "sight / attraction",
+              "explanation": "A Sehenswürdigkeit is something worth seeing."
+            },
+            {
+              "id": "a2-day-09-q2",
+              "prompt": "Which is a comparative?",
+              "choices": [
+                "schön",
+                "schöner",
+                "am schönsten",
+                "die schöne"
+              ],
+              "answer": "schöner",
+              "explanation": "Schöner means more beautiful."
+            }
+          ],
+          "checklist": [
+            {
+              "id": "watch",
+              "label": "Watch adjective and city segment",
+              "minutes": 50
+            },
+            {
+              "id": "notes",
+              "label": "Review adjective forms",
+              "minutes": 30
+            },
+            {
+              "id": "flashcards",
+              "label": "Practice city cards",
+              "minutes": 20
+            },
+            {
+              "id": "quiz",
+              "label": "Complete city quiz",
+              "minutes": 10
+            }
+          ],
+          "reviewPrompt": "Plan a city visit in German."
+        },
+        {
+          "id": "a2-day-10",
+          "level": "a2",
+          "day": 10,
+          "chapterId": "a2-ch09",
+          "title": "Werden, Passive, Job Ads, CV",
+          "focus": "Professional German",
+          "durationMinutes": 145,
+          "video": {
+            "source": "A2 transcript",
+            "timestampStart": "06:45:00",
+            "timestampEnd": "07:45:00",
+            "watchMinutes": 60
+          },
+          "sourceRefs": [
+            {
+              "file": "A2/A2 German Transcript for youtube video.pdf",
+              "pages": "171-198",
+              "timestamp": "06:45:00-07:45:00"
+            }
+          ],
+          "objectives": [
+            "Use werden for future and passive recognition.",
+            "Read a basic job advertisement.",
+            "Prepare German CV vocabulary."
+          ],
+          "grammar": [
+            {
+              "title": "Werden and passive",
+              "explanation": "Werden can form future tense with an infinitive, and passive with a past participle. At A2, focus on recognizing the pattern.",
+              "examples": [
+                {
+                  "de": "Ich werde morgen arbeiten.",
+                  "en": "I will work tomorrow."
+                },
+                {
+                  "de": "Die Bewerbung wird geprüft.",
+                  "en": "The application is being checked."
+                }
+              ]
+            }
+          ],
+          "vocabulary": [
+            {
+              "de": "werden",
+              "en": "to become / will / passive auxiliary",
+              "type": "verb"
+            },
+            {
+              "de": "die Bewerbung",
+              "en": "application",
+              "type": "work"
+            },
+            {
+              "de": "der Lebenslauf",
+              "en": "CV / resume",
+              "type": "work"
+            },
+            {
+              "de": "die Stellenanzeige",
+              "en": "job advertisement",
+              "type": "work"
+            },
+            {
+              "de": "die Erfahrung",
+              "en": "experience",
+              "type": "work"
+            },
+            {
+              "de": "die Kenntnisse",
+              "en": "skills / knowledge",
+              "type": "work"
+            },
+            {
+              "de": "erforderlich",
+              "en": "required",
+              "type": "job ad"
+            },
+            {
+              "de": "wünschenswert",
+              "en": "desirable",
+              "type": "job ad"
+            }
+          ],
+          "phrases": [
+            {
+              "de": "Ich werde meine Bewerbung morgen schicken.",
+              "en": "I will send my application tomorrow.",
+              "context": "future"
+            },
+            {
+              "de": "Berufserfahrung ist erforderlich.",
+              "en": "Professional experience is required.",
+              "context": "job ad"
+            },
+            {
+              "de": "Im Lebenslauf stehen meine Kenntnisse.",
+              "en": "My skills are listed in the CV.",
+              "context": "CV"
+            }
+          ],
+          "exercises": [
+            {
+              "type": "job ad",
+              "prompt": "Find required and desirable items in a sample job ad."
+            },
+            {
+              "type": "writing",
+              "prompt": "Write a five-line CV summary in German."
+            }
+          ],
+          "quiz": [
+            {
+              "id": "a2-day-10-q1",
+              "prompt": "What does erforderlich mean?",
+              "choices": [
+                "optional",
+                "required",
+                "expensive",
+                "furnished"
+              ],
+              "answer": "required",
+              "explanation": "Erforderlich means required."
+            },
+            {
+              "id": "a2-day-10-q2",
+              "prompt": "Which word means CV?",
+              "choices": [
+                "die Bewerbung",
+                "der Lebenslauf",
+                "die Anzeige",
+                "die Kenntnisse"
+              ],
+              "answer": "der Lebenslauf",
+              "explanation": "Der Lebenslauf is a CV or resume."
+            }
+          ],
+          "checklist": [
+            {
+              "id": "watch",
+              "label": "Watch werden and job segment",
+              "minutes": 60
+            },
+            {
+              "id": "notes",
+              "label": "Review job ad vocabulary",
+              "minutes": 30
+            },
+            {
+              "id": "flashcards",
+              "label": "Practice work cards",
+              "minutes": 20
+            },
+            {
+              "id": "quiz",
+              "label": "Complete job quiz",
+              "minutes": 10
+            }
+          ],
+          "reviewPrompt": "Summarize a job ad in German."
+        },
+        {
+          "id": "a2-day-11",
+          "level": "a2",
+          "day": 11,
+          "chapterId": "a2-ch10",
+          "title": "Genitive and Car Vocabulary",
+          "focus": "Possession in formal German",
+          "durationMinutes": 115,
+          "video": {
+            "source": "A2 transcript",
+            "timestampStart": "07:45:00",
+            "timestampEnd": "08:25:00",
+            "watchMinutes": 40
+          },
+          "sourceRefs": [
+            {
+              "file": "A2/A2 German Transcript for youtube video.pdf",
+              "pages": "198-216",
+              "timestamp": "07:45:00-08:25:00"
+            }
+          ],
+          "objectives": [
+            "Recognize genitive articles.",
+            "Understand formal possession structures.",
+            "Use car and car-part vocabulary."
+          ],
+          "grammar": [
+            {
+              "title": "Genitive basics",
+              "explanation": "Genitive shows possession and appears often in formal writing. Masculine and neuter use des, feminine and plural use der.",
+              "examples": [
+                {
+                  "de": "Das Auto des Vaters ist neu.",
+                  "en": "The father's car is new."
+                },
+                {
+                  "de": "Die Farbe der Tür ist rot.",
+                  "en": "The color of the door is red."
+                }
+              ]
+            }
+          ],
+          "vocabulary": [
+            {
+              "de": "des",
+              "en": "of the masculine/neuter",
+              "type": "genitive"
+            },
+            {
+              "de": "der",
+              "en": "of the feminine/plural",
+              "type": "genitive"
+            },
+            {
+              "de": "das Auto",
+              "en": "car",
+              "type": "car"
+            },
+            {
+              "de": "der Motor",
+              "en": "engine",
+              "type": "car"
+            },
+            {
+              "de": "der Reifen",
+              "en": "tire",
+              "type": "car"
+            },
+            {
+              "de": "die Tür",
+              "en": "door",
+              "type": "car"
+            },
+            {
+              "de": "fahren",
+              "en": "to drive / travel",
+              "type": "verb"
+            },
+            {
+              "de": "reparieren",
+              "en": "to repair",
+              "type": "verb"
+            }
+          ],
+          "phrases": [
+            {
+              "de": "Der Motor des Autos ist kaputt.",
+              "en": "The car's engine is broken.",
+              "context": "genitive"
+            },
+            {
+              "de": "Ich muss den Reifen reparieren.",
+              "en": "I have to repair the tire.",
+              "context": "car"
+            },
+            {
+              "de": "Das Auto meines Freundes ist alt.",
+              "en": "My friend's car is old.",
+              "context": "genitive"
+            }
+          ],
+          "exercises": [
+            {
+              "type": "grammar",
+              "prompt": "Convert three von phrases into genitive phrases."
+            },
+            {
+              "type": "scenario",
+              "prompt": "Explain a car problem to a mechanic using three car-part words."
+            }
+          ],
+          "quiz": [
+            {
+              "id": "a2-day-11-q1",
+              "prompt": "Which genitive article is used for masculine/neuter?",
+              "choices": [
+                "den",
+                "dem",
+                "des",
+                "die"
+              ],
+              "answer": "des",
+              "explanation": "Des marks masculine and neuter genitive."
+            },
+            {
+              "id": "a2-day-11-q2",
+              "prompt": "What does der Reifen mean?",
+              "choices": [
+                "engine",
+                "tire",
+                "door",
+                "seat"
+              ],
+              "answer": "tire",
+              "explanation": "Der Reifen is a tire."
+            }
+          ],
+          "checklist": [
+            {
+              "id": "watch",
+              "label": "Watch genitive segment",
+              "minutes": 40
+            },
+            {
+              "id": "notes",
+              "label": "Review genitive articles",
+              "minutes": 30
+            },
+            {
+              "id": "flashcards",
+              "label": "Practice car cards",
+              "minutes": 20
+            },
+            {
+              "id": "quiz",
+              "label": "Complete genitive quiz",
+              "minutes": 10
+            }
+          ],
+          "reviewPrompt": "Describe possession with des and der."
+        },
+        {
+          "id": "a2-day-12",
+          "level": "a2",
+          "day": 12,
+          "chapterId": "a2-ch11",
+          "title": "Relative Clauses, Films, Products",
+          "focus": "Adding precise descriptions",
+          "durationMinutes": 130,
+          "video": {
+            "source": "A2 transcript",
+            "timestampStart": "08:25:00",
+            "timestampEnd": "09:20:00",
+            "watchMinutes": 55
+          },
+          "sourceRefs": [
+            {
+              "file": "A2/A2 German Transcript for youtube video.pdf",
+              "pages": "216-242",
+              "timestamp": "08:25:00-09:20:00"
+            }
+          ],
+          "objectives": [
+            "Recognize relative pronouns.",
+            "Build simple relative clauses.",
+            "Talk about films, series, products, and inventions."
+          ],
+          "grammar": [
+            {
+              "title": "Relative clauses",
+              "explanation": "Relative clauses describe a noun and send the conjugated verb to the end. The relative pronoun matches gender and case.",
+              "examples": [
+                {
+                  "de": "Das ist der Film, den ich gestern gesehen habe.",
+                  "en": "That is the film that I saw yesterday."
+                },
+                {
+                  "de": "Das ist ein Produkt, das sehr praktisch ist.",
+                  "en": "That is a product that is very practical."
+                }
+              ]
+            }
+          ],
+          "vocabulary": [
+            {
+              "de": "der Film",
+              "en": "film",
+              "type": "media"
+            },
+            {
+              "de": "die Serie",
+              "en": "series",
+              "type": "media"
+            },
+            {
+              "de": "die Erfindung",
+              "en": "invention",
+              "type": "product"
+            },
+            {
+              "de": "das Produkt",
+              "en": "product",
+              "type": "product"
+            },
+            {
+              "de": "praktisch",
+              "en": "practical",
+              "type": "adjective"
+            },
+            {
+              "de": "spannend",
+              "en": "exciting",
+              "type": "adjective"
+            },
+            {
+              "de": "die Handlung",
+              "en": "plot",
+              "type": "media"
+            },
+            {
+              "de": "erfinden",
+              "en": "to invent",
+              "type": "verb"
+            }
+          ],
+          "phrases": [
+            {
+              "de": "Das ist eine Serie, die ich empfehlen kann.",
+              "en": "That is a series that I can recommend.",
+              "context": "relative"
+            },
+            {
+              "de": "Die Handlung ist sehr spannend.",
+              "en": "The plot is very exciting.",
+              "context": "media"
+            },
+            {
+              "de": "Dieses Produkt ist praktisch, weil es Zeit spart.",
+              "en": "This product is practical because it saves time.",
+              "context": "product"
+            }
+          ],
+          "exercises": [
+            {
+              "type": "media",
+              "prompt": "Describe a favorite film or series with two relative clauses."
+            },
+            {
+              "type": "product",
+              "prompt": "Describe a product or invention and why it is useful."
+            }
+          ],
+          "quiz": [
+            {
+              "id": "a2-day-12-q1",
+              "prompt": "Where does the conjugated verb go in a relative clause?",
+              "choices": [
+                "first",
+                "second",
+                "end",
+                "before the noun"
+              ],
+              "answer": "end",
+              "explanation": "Relative clauses are subordinate clauses, so the verb goes to the end."
+            },
+            {
+              "id": "a2-day-12-q2",
+              "prompt": "What does spannend mean?",
+              "choices": [
+                "boring",
+                "exciting",
+                "broken",
+                "furnished"
+              ],
+              "answer": "exciting",
+              "explanation": "Spannend means exciting."
+            }
+          ],
+          "checklist": [
+            {
+              "id": "watch",
+              "label": "Watch relative clause segment",
+              "minutes": 55
+            },
+            {
+              "id": "notes",
+              "label": "Review relative pronouns",
+              "minutes": 30
+            },
+            {
+              "id": "flashcards",
+              "label": "Practice media cards",
+              "minutes": 20
+            },
+            {
+              "id": "quiz",
+              "label": "Complete relative quiz",
+              "minutes": 10
+            }
+          ],
+          "reviewPrompt": "Describe something using der/die/das relative pronouns."
+        },
+        {
+          "id": "a2-day-13",
+          "level": "a2",
+          "day": 13,
+          "chapterId": "a2-ch12",
+          "title": "Reflexive Verbs and Emotions",
+          "focus": "Talking about yourself naturally",
+          "durationMinutes": 125,
+          "video": {
+            "source": "A2 transcript",
+            "timestampStart": "09:20:00",
+            "timestampEnd": "10:10:00",
+            "watchMinutes": 50
+          },
+          "sourceRefs": [
+            {
+              "file": "A2/A2 German Transcript for youtube video.pdf",
+              "pages": "242-266",
+              "timestamp": "09:20:00-10:10:00"
+            },
+            {
+              "file": "A2/Important-Reflexive-Verbs-in-Akkusativ-Dativ.pdf",
+              "pages": "sample",
+              "note": "Reflexive verbs list"
+            }
+          ],
+          "objectives": [
+            "Use reflexive pronouns in common verbs.",
+            "Talk about emotions and feelings.",
+            "Distinguish accusative and dative reflexive pronouns in common chunks."
+          ],
+          "grammar": [
+            {
+              "title": "Reflexive verbs",
+              "explanation": "Reflexive verbs use a pronoun that refers back to the subject: ich freue mich, ich wasche mir die Hände.",
+              "examples": [
+                {
+                  "de": "Ich fühle mich gut.",
+                  "en": "I feel good."
+                },
+                {
+                  "de": "Ich interessiere mich für Musik.",
+                  "en": "I am interested in music."
+                }
+              ]
+            }
+          ],
+          "vocabulary": [
+            {
+              "de": "sich fühlen",
+              "en": "to feel",
+              "type": "reflexive"
+            },
+            {
+              "de": "sich freuen",
+              "en": "to be happy / look forward",
+              "type": "reflexive"
+            },
+            {
+              "de": "sich interessieren",
+              "en": "to be interested",
+              "type": "reflexive"
+            },
+            {
+              "de": "glücklich",
+              "en": "happy",
+              "type": "emotion"
+            },
+            {
+              "de": "traurig",
+              "en": "sad",
+              "type": "emotion"
+            },
+            {
+              "de": "nervös",
+              "en": "nervous",
+              "type": "emotion"
+            },
+            {
+              "de": "ruhig",
+              "en": "calm",
+              "type": "emotion"
+            },
+            {
+              "de": "müde",
+              "en": "tired",
+              "type": "feeling"
+            }
+          ],
+          "phrases": [
+            {
+              "de": "Ich fühle mich heute ruhig.",
+              "en": "I feel calm today.",
+              "context": "emotion"
+            },
+            {
+              "de": "Ich freue mich auf das Wochenende.",
+              "en": "I am looking forward to the weekend.",
+              "context": "reflexive"
+            },
+            {
+              "de": "Ich interessiere mich für deutsche Filme.",
+              "en": "I am interested in German films.",
+              "context": "reflexive"
+            }
+          ],
+          "exercises": [
+            {
+              "type": "journal",
+              "prompt": "Write a short emotion journal with five reflexive sentences."
+            },
+            {
+              "type": "speaking",
+              "prompt": "Explain what you are interested in and what you are looking forward to."
+            }
+          ],
+          "quiz": [
+            {
+              "id": "a2-day-13-q1",
+              "prompt": "Which phrase means I feel good?",
+              "choices": [
+                "Ich freue mich gut.",
+                "Ich fühle mich gut.",
+                "Ich interessiere mich gut.",
+                "Ich wasche mich gut."
+              ],
+              "answer": "Ich fühle mich gut.",
+              "explanation": "Sich fühlen is to feel."
+            },
+            {
+              "id": "a2-day-13-q2",
+              "prompt": "What does nervös mean?",
+              "choices": [
+                "calm",
+                "tired",
+                "nervous",
+                "happy"
+              ],
+              "answer": "nervous",
+              "explanation": "Nervös means nervous."
+            }
+          ],
+          "checklist": [
+            {
+              "id": "watch",
+              "label": "Watch reflexive segment",
+              "minutes": 50
+            },
+            {
+              "id": "notes",
+              "label": "Review reflexive pronouns",
+              "minutes": 30
+            },
+            {
+              "id": "flashcards",
+              "label": "Practice emotion cards",
+              "minutes": 20
+            },
+            {
+              "id": "quiz",
+              "label": "Complete reflexive quiz",
+              "minutes": 10
+            }
+          ],
+          "reviewPrompt": "Talk about how you feel and what interests you."
+        },
+        {
+          "id": "a2-day-14",
+          "level": "a2",
+          "day": 14,
+          "chapterId": "a2-ch07",
+          "title": "Living in Germany Scenario Lab",
+          "focus": "Apartment, bureaucracy, transport",
+          "durationMinutes": 110,
+          "video": {
+            "source": "A2 practical notes",
+            "timestampStart": "scenario review",
+            "timestampEnd": "scenario review",
+            "watchMinutes": 0
+          },
+          "sourceRefs": [
+            {
+              "file": "A2/A2-Vocab-and-Phrases-Only-Notes.pdf",
+              "pages": "housing and travel practical pages",
+              "note": "Scenario consolidation"
+            }
+          ],
+          "objectives": [
+            "Combine housing, travel, and polite request vocabulary.",
+            "Read practical real-life texts more confidently.",
+            "Use purpose clauses for life goals."
+          ],
+          "grammar": [
+            {
+              "title": "Scenario chaining",
+              "explanation": "A2 fluency grows when you chain small grammar patterns: Ich suche eine Wohnung, weil ... Ich brauche einen Termin, damit ...",
+              "examples": [
+                {
+                  "de": "Ich suche eine Wohnung, weil mein Arbeitsweg zu lang ist.",
+                  "en": "I am looking for an apartment because my commute is too long."
+                },
+                {
+                  "de": "Ich mache einen Termin, damit ich die Wohnung besichtigen kann.",
+                  "en": "I make an appointment so that I can view the apartment."
+                }
+              ]
+            }
+          ],
+          "vocabulary": [
+            {
+              "de": "der Arbeitsweg",
+              "en": "commute",
+              "type": "living"
+            },
+            {
+              "de": "der Vermieter",
+              "en": "landlord",
+              "type": "housing"
+            },
+            {
+              "de": "die Mieterin",
+              "en": "tenant female",
+              "type": "housing"
+            },
+            {
+              "de": "die Anmeldung",
+              "en": "registration",
+              "type": "bureaucracy"
+            },
+            {
+              "de": "das Formular",
+              "en": "form",
+              "type": "bureaucracy"
+            },
+            {
+              "de": "unterschreiben",
+              "en": "to sign",
+              "type": "bureaucracy"
+            }
+          ],
+          "phrases": [
+            {
+              "de": "Ich möchte das Formular unterschreiben.",
+              "en": "I would like to sign the form.",
+              "context": "bureaucracy"
+            },
+            {
+              "de": "Könnten wir einen Termin vereinbaren?",
+              "en": "Could we arrange an appointment?",
+              "context": "polite"
+            },
+            {
+              "de": "Der Arbeitsweg ist zu lang.",
+              "en": "The commute is too long.",
+              "context": "housing"
+            }
+          ],
+          "exercises": [
+            {
+              "type": "scenario",
+              "prompt": "Write a message to a landlord asking for a viewing and mentioning your move-in date."
+            },
+            {
+              "type": "scenario",
+              "prompt": "Role-play registering your address: ask for the form, sign it, and ask a question."
+            }
+          ],
+          "quiz": [
+            {
+              "id": "a2-day-14-q1",
+              "prompt": "What does die Anmeldung mean in Germany?",
+              "choices": [
+                "address registration",
+                "restaurant bill",
+                "train ticket",
+                "film plot"
+              ],
+              "answer": "address registration",
+              "explanation": "Anmeldung is address registration."
+            },
+            {
+              "id": "a2-day-14-q2",
+              "prompt": "What does unterschreiben mean?",
+              "choices": [
+                "to sign",
+                "to return",
+                "to repair",
+                "to invent"
+              ],
+              "answer": "to sign",
+              "explanation": "Unterschreiben means to sign."
+            }
+          ],
+          "checklist": [
+            {
+              "id": "watch",
+              "label": "Review housing and bureaucracy notes",
+              "minutes": 20
+            },
+            {
+              "id": "notes",
+              "label": "Write scenario messages",
+              "minutes": 30
+            },
+            {
+              "id": "flashcards",
+              "label": "Practice living cards",
+              "minutes": 25
+            },
+            {
+              "id": "quiz",
+              "label": "Complete scenario quiz",
+              "minutes": 10
+            }
+          ],
+          "reviewPrompt": "Handle a housing viewing request in German."
+        },
+        {
+          "id": "a2-day-15",
+          "level": "a2",
+          "day": 15,
+          "chapterId": "a2-ch09",
+          "title": "Work and Application Scenario Lab",
+          "focus": "Job ads, CV, email writing",
+          "durationMinutes": 120,
+          "video": {
+            "source": "A2 practical notes",
+            "timestampStart": "scenario review",
+            "timestampEnd": "scenario review",
+            "watchMinutes": 0
+          },
+          "sourceRefs": [
+            {
+              "file": "A2/Complete-A2-Course-Notes.pdf",
+              "pages": "workplace and CV practical pages",
+              "note": "Professional scenario consolidation"
+            }
+          ],
+          "objectives": [
+            "Read the core fields of a job ad.",
+            "Write a short application email.",
+            "Describe skills and experience."
+          ],
+          "grammar": [
+            {
+              "title": "Professional sentence frames",
+              "explanation": "Use concise frames for professional writing: Hiermit bewerbe ich mich ..., Ich verfüge über ..., Im Anhang finden Sie ...",
+              "examples": [
+                {
+                  "de": "Hiermit bewerbe ich mich um die Stelle als Entwickler.",
+                  "en": "I hereby apply for the position as developer."
+                },
+                {
+                  "de": "Im Anhang finden Sie meinen Lebenslauf.",
+                  "en": "Attached you will find my CV."
+                }
+              ]
+            }
+          ],
+          "vocabulary": [
+            {
+              "de": "hiermit",
+              "en": "hereby",
+              "type": "formal"
+            },
+            {
+              "de": "im Anhang",
+              "en": "attached",
+              "type": "formal"
+            },
+            {
+              "de": "sich bewerben",
+              "en": "to apply",
+              "type": "work"
+            },
+            {
+              "de": "die Vollzeit",
+              "en": "full-time",
+              "type": "work"
+            },
+            {
+              "de": "die Teilzeit",
+              "en": "part-time",
+              "type": "work"
+            },
+            {
+              "de": "die Qualifikation",
+              "en": "qualification",
+              "type": "work"
+            }
+          ],
+          "phrases": [
+            {
+              "de": "Ich verfüge über gute Deutschkenntnisse.",
+              "en": "I have good German skills.",
+              "context": "application"
+            },
+            {
+              "de": "Im Anhang finden Sie meinen Lebenslauf.",
+              "en": "Attached you will find my CV.",
+              "context": "application"
+            },
+            {
+              "de": "Ich freue mich auf Ihre Antwort.",
+              "en": "I look forward to your reply.",
+              "context": "application"
+            }
+          ],
+          "exercises": [
+            {
+              "type": "writing",
+              "prompt": "Write a short application email with greeting, role, skills, attachment, and closing."
+            },
+            {
+              "type": "reading",
+              "prompt": "Mark required versus desirable requirements in a sample job ad."
+            }
+          ],
+          "quiz": [
+            {
+              "id": "a2-day-15-q1",
+              "prompt": "Which phrase introduces an attached CV?",
+              "choices": [
+                "Im Anhang finden Sie meinen Lebenslauf.",
+                "Ich wohne in Berlin.",
+                "Ich gehe in den Bahnhof.",
+                "Das Handy ist kaputt."
+              ],
+              "answer": "Im Anhang finden Sie meinen Lebenslauf.",
+              "explanation": "This is the standard attachment phrase."
+            },
+            {
+              "id": "a2-day-15-q2",
+              "prompt": "What does sich bewerben mean?",
+              "choices": [
+                "to apply",
+                "to complain",
+                "to reserve",
+                "to change trains"
+              ],
+              "answer": "to apply",
+              "explanation": "Sich bewerben is to apply for a job."
+            }
+          ],
+          "checklist": [
+            {
+              "id": "watch",
+              "label": "Review job ad and CV notes",
+              "minutes": 20
+            },
+            {
+              "id": "notes",
+              "label": "Draft application email",
+              "minutes": 40
+            },
+            {
+              "id": "flashcards",
+              "label": "Practice work cards",
+              "minutes": 25
+            },
+            {
+              "id": "quiz",
+              "label": "Complete work scenario quiz",
+              "minutes": 10
+            }
+          ],
+          "reviewPrompt": "Send a clear A2-level application email."
+        },
+        {
+          "id": "a2-day-16",
+          "level": "a2",
+          "day": 16,
+          "chapterId": "a2-ch12",
+          "title": "A2 Speaking and Writing Sprint",
+          "focus": "Active production",
+          "durationMinutes": 110,
+          "video": {
+            "source": "A2 review notes",
+            "timestampStart": "review",
+            "timestampEnd": "review",
+            "watchMinutes": 0
+          },
+          "sourceRefs": [
+            {
+              "file": "A2/Complete-A2-Course-Notes.pdf",
+              "pages": "all A2 practical review",
+              "note": "Production sprint"
+            }
+          ],
+          "objectives": [
+            "Produce connected A2 speech with reasons and contrasts.",
+            "Write short practical messages.",
+            "Review weak flashcards."
+          ],
+          "grammar": [
+            {
+              "title": "Production checklist",
+              "explanation": "A strong A2 answer usually has one reason, one contrast, and one detail: Ich möchte ..., weil ... Obwohl ..., ...",
+              "examples": [
+                {
+                  "de": "Ich möchte umziehen, weil meine Wohnung klein ist.",
+                  "en": "I want to move because my apartment is small."
+                },
+                {
+                  "de": "Obwohl Deutsch schwer ist, macht es mir Spaß.",
+                  "en": "Although German is hard, I enjoy it."
+                }
+              ]
+            }
+          ],
+          "vocabulary": [
+            {
+              "de": "der Grund",
+              "en": "reason",
+              "type": "speaking"
+            },
+            {
+              "de": "der Vorteil",
+              "en": "advantage",
+              "type": "speaking"
+            },
+            {
+              "de": "der Nachteil",
+              "en": "disadvantage",
+              "type": "speaking"
+            },
+            {
+              "de": "meiner Meinung nach",
+              "en": "in my opinion",
+              "type": "speaking"
+            },
+            {
+              "de": "einerseits",
+              "en": "on the one hand",
+              "type": "speaking"
+            },
+            {
+              "de": "andererseits",
+              "en": "on the other hand",
+              "type": "speaking"
+            }
+          ],
+          "phrases": [
+            {
+              "de": "Meiner Meinung nach ist das wichtig.",
+              "en": "In my opinion, that is important.",
+              "context": "opinion"
+            },
+            {
+              "de": "Einerseits ist es teuer, andererseits ist es praktisch.",
+              "en": "On the one hand it is expensive, on the other hand it is practical.",
+              "context": "contrast"
+            },
+            {
+              "de": "Der größte Vorteil ist die Flexibilität.",
+              "en": "The biggest advantage is flexibility.",
+              "context": "speaking"
+            }
+          ],
+          "exercises": [
+            {
+              "type": "speaking",
+              "prompt": "Give three one-minute answers: apartment search, job search, learning German."
+            },
+            {
+              "type": "writing",
+              "prompt": "Write two short messages: a complaint and an appointment request."
+            }
+          ],
+          "quiz": [
+            {
+              "id": "a2-day-16-q1",
+              "prompt": "What does meiner Meinung nach mean?",
+              "choices": [
+                "in my opinion",
+                "on the weekend",
+                "attached",
+                "unfortunately"
+              ],
+              "answer": "in my opinion",
+              "explanation": "Meiner Meinung nach is a useful opinion frame."
+            },
+            {
+              "id": "a2-day-16-q2",
+              "prompt": "Which word means disadvantage?",
+              "choices": [
+                "der Vorteil",
+                "der Nachteil",
+                "der Grund",
+                "die Lösung"
+              ],
+              "answer": "der Nachteil",
+              "explanation": "Nachteil means disadvantage."
+            }
+          ],
+          "checklist": [
+            {
+              "id": "watch",
+              "label": "Review production notes",
+              "minutes": 15
+            },
+            {
+              "id": "notes",
+              "label": "Write speaking outlines",
+              "minutes": 30
+            },
+            {
+              "id": "flashcards",
+              "label": "Clear weak A2 cards",
+              "minutes": 35
+            },
+            {
+              "id": "quiz",
+              "label": "Complete sprint quiz",
+              "minutes": 10
+            }
+          ],
+          "reviewPrompt": "Speak for one minute without stopping."
+        },
+        {
+          "id": "a2-day-17",
+          "level": "a2",
+          "day": 17,
+          "chapterId": "a2-ch12",
+          "title": "A2 Exam Simulation",
+          "focus": "Integrated exam practice",
+          "durationMinutes": 130,
+          "video": {
+            "source": "A2 review notes",
+            "timestampStart": "exam review",
+            "timestampEnd": "exam review",
+            "watchMinutes": 0
+          },
+          "sourceRefs": [
+            {
+              "file": "A2/Complete-A2-Course-Notes.pdf",
+              "pages": "full A2 review",
+              "note": "Exam-style consolidation"
+            }
+          ],
+          "objectives": [
+            "Practice A2 reading, writing, speaking, and grammar control.",
+            "Use connectors and case forms under time pressure.",
+            "Identify final weak areas."
+          ],
+          "grammar": [
+            {
+              "title": "A2 grammar checkpoint",
+              "explanation": "Review case-governing prepositions, Wechselpräpositionen, connectors, modal past, purpose clauses, adjective endings, werden/passive, genitive, relative clauses, and reflexive verbs.",
+              "examples": [
+                {
+                  "de": "Ich bewerbe mich, weil die Stelle gut zu mir passt.",
+                  "en": "I am applying because the position fits me well."
+                },
+                {
+                  "de": "Das ist die Wohnung, die ich besichtigt habe.",
+                  "en": "That is the apartment that I viewed."
+                }
+              ]
+            }
+          ],
+          "vocabulary": [
+            {
+              "de": "die Aufgabe",
+              "en": "task",
+              "type": "exam"
+            },
+            {
+              "de": "die Lösung",
+              "en": "solution",
+              "type": "exam"
+            },
+            {
+              "de": "die Zeit",
+              "en": "time",
+              "type": "exam"
+            },
+            {
+              "de": "prüfen",
+              "en": "to check / test",
+              "type": "exam"
+            },
+            {
+              "de": "korrigieren",
+              "en": "to correct",
+              "type": "exam"
+            },
+            {
+              "de": "verbessern",
+              "en": "to improve",
+              "type": "exam"
+            }
+          ],
+          "phrases": [
+            {
+              "de": "Ich möchte meine Antwort korrigieren.",
+              "en": "I would like to correct my answer.",
+              "context": "exam"
+            },
+            {
+              "de": "Könnten Sie die Aufgabe wiederholen?",
+              "en": "Could you repeat the task?",
+              "context": "exam"
+            },
+            {
+              "de": "Ich brauche noch eine Minute.",
+              "en": "I need one more minute.",
+              "context": "exam"
+            }
+          ],
+          "exercises": [
+            {
+              "type": "exam",
+              "prompt": "Write an A2 email: ask for information, explain your situation, request an appointment."
+            },
+            {
+              "type": "speaking",
+              "prompt": "Answer two A2 speaking prompts with reasons, contrast, and one example."
+            }
+          ],
+          "quiz": [
+            {
+              "id": "a2-day-17-q1",
+              "prompt": "Which phrase politely asks for repetition?",
+              "choices": [
+                "Könnten Sie die Aufgabe wiederholen?",
+                "Ich fahre mit dem Bus.",
+                "Der Motor ist kaputt.",
+                "Ich freue mich."
+              ],
+              "answer": "Könnten Sie die Aufgabe wiederholen?",
+              "explanation": "Könnten Sie ... is a polite request."
+            },
+            {
+              "id": "a2-day-17-q2",
+              "prompt": "What does verbessern mean?",
+              "choices": [
+                "to improve",
+                "to invent",
+                "to reserve",
+                "to return"
+              ],
+              "answer": "to improve",
+              "explanation": "Verbessern means to improve."
+            }
+          ],
+          "checklist": [
+            {
+              "id": "watch",
+              "label": "Review A2 exam sections",
+              "minutes": 15
+            },
+            {
+              "id": "notes",
+              "label": "Complete timed writing task",
+              "minutes": 35
+            },
+            {
+              "id": "flashcards",
+              "label": "Practice due A2 cards",
+              "minutes": 35
+            },
+            {
+              "id": "quiz",
+              "label": "Complete exam quiz",
+              "minutes": 15
+            }
+          ],
+          "reviewPrompt": "Mark topics that still need B1-style reinforcement."
+        },
+        {
+          "id": "a2-day-18",
+          "level": "a2",
+          "day": 18,
+          "chapterId": "a2-ch12",
+          "title": "A2 Consolidation and B1 Bridge",
+          "focus": "Stabilize and plan next modules",
+          "durationMinutes": 90,
+          "video": {
+            "source": "A2 transcript",
+            "timestampStart": "00:06:45",
+            "timestampEnd": "00:10:56",
+            "watchMinutes": 5
+          },
+          "sourceRefs": [
+            {
+              "file": "A2/A2 German Transcript for youtube video.pdf",
+              "pages": "3-5",
+              "timestamp": "00:06:45-00:10:56"
+            }
+          ],
+          "objectives": [
+            "Finish A2 timeline.",
+            "Review all due cards.",
+            "Prepare the architecture for B1/B2 expansion."
+          ],
+          "grammar": [
+            {
+              "title": "A2 to B1 bridge",
+              "explanation": "B1 will deepen narration, opinions, formal writing, subjunctive requests, passive, relative clauses, and extended conversation.",
+              "examples": [
+                {
+                  "de": "Ich kann erklären, warum ich nach Deutschland ziehen möchte.",
+                  "en": "I can explain why I want to move to Germany."
+                },
+                {
+                  "de": "Ich möchte meine Sprachkenntnisse weiter verbessern.",
+                  "en": "I would like to keep improving my language skills."
+                }
+              ]
+            }
+          ],
+          "vocabulary": [
+            {
+              "de": "die Grundlage",
+              "en": "foundation",
+              "type": "study"
+            },
+            {
+              "de": "fortgeschritten",
+              "en": "advanced",
+              "type": "study"
+            },
+            {
+              "de": "die Unterhaltung",
+              "en": "conversation",
+              "type": "study"
+            },
+            {
+              "de": "ausführlich",
+              "en": "detailed",
+              "type": "adjective"
+            },
+            {
+              "de": "flüssig",
+              "en": "fluent",
+              "type": "adjective"
+            },
+            {
+              "de": "sicher",
+              "en": "confident / safe",
+              "type": "adjective"
+            }
+          ],
+          "phrases": [
+            {
+              "de": "Ich kann mich im Alltag verständigen.",
+              "en": "I can communicate in daily life.",
+              "context": "self-assessment"
+            },
+            {
+              "de": "Ich möchte flüssiger sprechen.",
+              "en": "I would like to speak more fluently.",
+              "context": "goal"
+            },
+            {
+              "de": "B1 ist mein nächstes Ziel.",
+              "en": "B1 is my next goal.",
+              "context": "study"
+            }
+          ],
+          "exercises": [
+            {
+              "type": "reflection",
+              "prompt": "Write an A2 progress report in German with strengths, weak points, and B1 goals."
+            },
+            {
+              "type": "planning",
+              "prompt": "Choose three B1 modules you would add next: speaking, writing, grammar, career, or exam prep."
+            }
+          ],
+          "quiz": [
+            {
+              "id": "a2-day-18-q1",
+              "prompt": "What does flüssig mean in a language-learning context?",
+              "choices": [
+                "fluent",
+                "broken",
+                "formal",
+                "required"
+              ],
+              "answer": "fluent",
+              "explanation": "Flüssig means fluent or fluid."
+            },
+            {
+              "id": "a2-day-18-q2",
+              "prompt": "Which phrase means I can communicate in daily life?",
+              "choices": [
+                "Ich kann mich im Alltag verständigen.",
+                "Ich kann einen Reifen reparieren.",
+                "Ich kann die Rechnung bezahlen.",
+                "Ich kann das Produkt zurückgeben."
+              ],
+              "answer": "Ich kann mich im Alltag verständigen.",
+              "explanation": "Sich verständigen means to communicate or make oneself understood."
+            }
+          ],
+          "checklist": [
+            {
+              "id": "watch",
+              "label": "Review A2 pacing advice",
+              "minutes": 5
+            },
+            {
+              "id": "notes",
+              "label": "Write A2 reflection",
+              "minutes": 25
+            },
+            {
+              "id": "flashcards",
+              "label": "Clear all due A2 flashcards",
+              "minutes": 35
+            },
+            {
+              "id": "quiz",
+              "label": "Complete bridge quiz",
+              "minutes": 10
+            }
+          ],
+          "reviewPrompt": "Plan the B1 content modules you want next."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,8 @@
+node_modules/
+client/dist/
+server/storage/
+A1/
+A2/
+german-30day-course.html
+.DS_Store
+npm-debug.log*

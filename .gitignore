@@ -1,0 +1,7 @@
+node_modules/
+client/dist/
+server/storage/
+.DS_Store
+npm-debug.log*
+.vercel/
+german-30day-course.html
