@@ -5,3 +5,4 @@ server/storage/
 npm-debug.log*
 .vercel/
 german-30day-course.html
+.vercel
